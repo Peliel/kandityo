@@ -106,16 +106,16 @@ Käyrän $V(f)$ paikallinen muoto pisteessä $p=(a,b)\in V(f)$ määrittyy $f$:n
     \end{equation*}
     Tällöin voidaan myös sanoa, että käyrä on \emph{singulaarinen}.
 \end{maaritelma}
-\begin{maaritelma}
-    Jos vähintään yksi osittaisderivaatoista ei ole nolla $p$:ssä, niin piste on \emph{epäsingulaarinen}. Jos kaikki käyrän pisteet ovat säännöllisiä, niin käyrä on \emph{epäsingulaarinen}.
-\end{maaritelma}
-Säännöllisessä pisteessä implisiittifunktiolause takaa, että käyrä näyttää paikallisesti (kompleksimielessä, $\dim_\C$) 1-ulotteiselta monistolta\footnote{Algebrallisessa geometriassa sanotaan \emph{varisto}, joka tiiviyden vuoksi jätetään määrittelemättä.}, ja on mahdollista määritellä yksikäsitteinen tangenttisuora. Kuvassa~\ref{kuva:käyriä-ja-singulariteetteja} on havainnollistettu singulaarisuutta. Singulaarinen käyrä voi leikata itseään tai muodostaa kärjen. Koska polynomit ovat kaikissa pisteissään derivoituvia, on singulaarisen käyrän kokonaisderivaatan oltavat huonosti käyttäytyvässä pisteessä nolla.
-\begin{figure*}
+\begin{figure*}[ht]
     \centering
     \includegraphics[width=0.7\textwidth]{figures/käyriä-ja-singulariteetteja.pdf}
     \caption{Yksi epäsingulaarinen käyrä ja kaksi singulaarista. Vasemmalta oikealle käyriä määrittävät yhtälöt ovat $y^2-x^3-x^2-1=0$, $y^2-x^3-x^2=0$ ja $y^2-x^3=0$.}
     \label{kuva:käyriä-ja-singulariteetteja}
 \end{figure*}
+\begin{maaritelma}
+    Jos vähintään yksi osittaisderivaatoista ei ole nolla $p$:ssä, niin piste on \emph{epäsingulaarinen}. Jos kaikki käyrän pisteet ovat säännöllisiä, niin käyrä on \emph{epäsingulaarinen}.
+\end{maaritelma}
+Säännöllisessä pisteessä implisiittifunktiolause takaa, että käyrä näyttää paikallisesti (kompleksimielessä, $\dim_\C$) 1-ulotteiselta monistolta\footnote{Algebrallisessa geometriassa sanotaan \emph{varisto}, joka tiiviyden vuoksi jätetään määrittelemättä.}, ja on mahdollista määritellä yksikäsitteinen tangenttisuora. Kuvassa~\ref{kuva:käyriä-ja-singulariteetteja} on havainnollistettu singulaarisuutta. Singulaarinen käyrä voi leikata itseään tai muodostaa kärjen. Koska polynomit ovat kaikissa pisteissään derivoituvia, on singulaarisen käyrän kokonaisderivaatan oltavat huonosti käyttäytyvässä pisteessä nolla.
 
 \subsection{Projektiivinen avaruus}
 \label{kpl:projektiivinen-avaruus}
@@ -227,7 +227,7 @@ Siinä missä projektiivinen paraabeli hipoo äärettömyyssuoraa tangentiaalise
     Tangenttisuorat pisteissä $[1:1:0]$ ja $[1:-1:0]$ ovat siis $X-Y=0$ ja $X+Y=0$. Nämä vastaavat suoria $h_2$ ja $h_1$.
 \end{esimerkki}
 Hyperboli lähestyy äärettömyyttä neljässä eri suunnassa, mutta vain kahdella asymptoottisella erilaisella tavalla. Näitä kahta asymptotiikkaa edustavat suorat $h_1$ ja $h_2$. Kulkemalla suoraa $h_1$ päädytään samaan äärettömyyshorisontin pisteeseen riippumatta siitä, kumpaan suuntaan suoraa kuljetaan. Äärettömyyshorisontti on ympyrä, jonka (origon suhteen) vastakkaiset pisteet on liimatty yhteen. Se siis ei ole $\R^2$:ta reunustava ympyrä, eikä $\P^2(\R)$ ole ``kiekko''.
-\begin{figure*}
+\begin{figure*}[h]
     \centering
     \includegraphics[width=0.7\textwidth]{figures/projektiivinen-hyperboli.pdf}
     \caption{Hyperboli $\R^2$:ssa ja $\P^2(\R)$:ssa.}

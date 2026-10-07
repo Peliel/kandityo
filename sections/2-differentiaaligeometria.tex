@@ -22,7 +22,7 @@ Sileä monisto on sellainen monisto, joka ei ole missään kohdin ``rutussa'', j
 \begin{maaritelma}
     Olkoon $M^n$ monisto. $M$:n \emph{koordinaattikartta} on pari $(U,\varphi)$, jossa $U\subset M$ on avoin ja $\varphi:U\to\hat U$ on homeomorfismi avoimeen joukkoon $\hat U\subset\R^n$. Koordinaattikartan \emph{koordinaattikuvaus} on $\varphi$.
 \end{maaritelma}
-\begin{figure*}
+\begin{figure*}[h]
     \centering
     \includegraphics[width=0.4\textwidth]{figures/maapallo.pdf}
     \caption{Yhtälön $x_1^2+x_2^2+x_3^2=6\ 371^2$ määrittämä monisto.}
@@ -44,7 +44,7 @@ Sileä monisto on sellainen monisto, joka ei ole missään kohdin ``rutussa'', j
     \end{equation*}
     tai $U_i\cap U_j=\emptyset$, niin $\mathcal{A}$ on \emph{sileä atlas}.
 \end{maaritelma}
-\begin{figure*}
+\begin{figure*}[h]
     \centering
     \includegraphics[width=0.5\textwidth]{figures/monisto-ja-koordkartat.pdf}
     \caption{Abstrakti 2-monisto ja kaksi sileästi yhteensopivaa karttaa.}
@@ -84,7 +84,7 @@ Joissakin tapauksissa hyödyllinen on myös konsepti, joka niputtaa kaikki tange
 \end{maaritelma}
 
 
-\subsection{Vektoriavaruuden suunnistus}
+\subsection{Suunnistus vektoriavaruudessa ja monistossa}
 Toisin kuin tutuissa vektoriavaruuksissa $\R^3\cong\text{span}\{e_1,e_2,e_3\}$, yleisessä vektoriavaruudessa $V$ ei ole päivänselvää tapaa määrittää ``positiivista'' tai ``negatiivista'' suuntaa.
 \begin{esimerkki}
     Olkoon $V$ funktioiden, jotka voidaan esittää sinin ja kosinin lineaariyhdistelyinä, vektoriavaruus. Tällöin se on 2-ulotteinen ja sen kanta on $\{\sin\theta,\cos\theta\}$, missä $\theta$ on vain yleinen muuttuja ilman määriteltyä arvoa. Kumpi suunnistetuista kannoista $(\sin\theta,\cos\theta)$ ja $(\cos\theta,\sin\theta)$ on positiivinen?
@@ -117,10 +117,7 @@ Tämä muuntomatriisi määrittää ekvivalenssirelaation, joka jakaa kannat kah
         \frac{\{K_\alpha\}}{\sim}=\{1,-1\}.
     \end{equation*}
 \end{proof}
-Matemaatikon tehtäväksi jää määritellä toinen näistä luokista ``positiiviseksi'' ja toinen ``negatiiviseksi''. Tämän jälkeen voidaan määritellä suunnistus vektoriavaruudessa.
-
-\subsection{Suunnistus monistossa}
-Moniston $M$ suunnistus määritellään sen tangenttiavaruuden suunnistuksen kautta.
+Matemaatikon tehtäväksi jää määritellä toinen näistä luokista ``positiiviseksi'' ja toinen ``negatiiviseksi''. Tämän jälkeen voidaan määritellä suunnistus vektoriavaruudessa. Moniston $M$ suunnistus määritellään sen tangenttiavaruuden suunnistuksen kautta.
 \begin{maaritelma}
     Olkoon $M$ sileä $n$-monisto. $M$:n \emph{pisteittäinen suunnistus} on suunnistuksen valinta jokaiselle tangenttiavaruudelle $T_pM$, $p\in M$.
 \end{maaritelma}

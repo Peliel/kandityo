@@ -263,9 +263,7 @@ Kun $|x|=\varepsilon$, on $|y|=0$. Siispä joukot $\{|x|=\varepsilon\}$ ja $\{|y
     Olkoon $\TT_1$ kuten yllä ja merkitään $\T=\partial\TT_1$. Linkki $\T\cap V(f)$ on isotooppinen linkkiin $\S_\varepsilon^3\cap V(f)$.
 \end{lemma}
 \begin{proof}
-    Hmm... apuja? En ole määritellyt isotopiaakaan =(
-
-    Ilman muuta ymmärrän miksi tämä on totta. Olen tarkoituksella vältellyt isotopian määrittelyä, koska sen voi määritellä 1) käsiä heilutellen helposti 2) täsmällisesti suurella työllä. En oikein osaa arvioida, miten tasapainoilla näiden välillä esimerkiksi tässä.
+    En keksinyt vielä hyvää tapaa.
 \end{proof}
 Koska linkkiä voidaan $\S_\varepsilon^3$:n sijasta tutkia toruksen pinnalla, on mahdollista osoittaa, että $V(f)$ on (iteroitu) torussolmu. 
 \begin{esimerkki}[Ensimmäisen asteen approksimaatio]
@@ -401,7 +399,7 @@ Näistä kahden solmun muodostaman linkin ja pujoskaavion perustapauksista voi i
 
 Kokonaisen linkin pujoskaavion tuntemuksen myötä tunnetaan nyt hyvin, miten algebralliselle käyrälle voidaan määrittää ensin linkki ja sitten pujoskaavio. Tutkitaan vielä lopuksi, millä ehdoilla pujoskaaviolla on linkki, joka on jonkin algebrallisen käyrän linkki.
 \begin{maaritelma}[Kaarideterminantti]
-    Olkoon $\linkki$ ja $\Gamma(\linkki)$ vastaava pujoskaavio.
+    Olkoon $\linkki$ linkki ja $\Gamma(\linkki)$ vastaava pujoskaavio. Olkoon $E$ alla esitetty pujoskaavion kaari.
     \begin{center}
         \begin{tikzpicture}
             \node[empty node] (a) at (-1,0) {};
@@ -420,8 +418,8 @@ Kokonaisen linkin pujoskaavion tuntemuksen myötä tunnetaan nyt hyvin, miten al
             \draw (b) -- node[edge value, near start, swap] {$a_{n+1}$} (b_do);
             \draw (b) -- node[edge value, near start] {$a_m$} (b_up);
         \end{tikzpicture}
-    \end{center}
-    Olkoon $E$ kuvassa näkyvä painoja $a_0,a_1$ vastaava kaari. Tällöin kaarideterminantti on
+    \end{center} 
+    Kaaren $E$ kaarideterminantti on
     \begin{equation*}
         \det E=a_0a_1-a_2\cdots a_na_{n+1}\cdots a_m.
     \end{equation*}

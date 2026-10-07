@@ -15,7 +15,7 @@ Kuitukimppua voidaan pitää topologisten avaruuksien tulon $X\times Y$ yleistyk
     Jos $E$ on muotoa $A\times B$, puhutaan ``triviaalista $A$-kimpusta yli $B$:n''.
 \end{huomautus}
 Kuitukimpun pitää olla paikallisesti triviaali eli muistuttaa tavallista tuloa, mutta globaalisti sen geometria voi olla vääntynyt. Kuva~\ref{kuva:mobius-nauha} esittää epätriviaalisti vääntynyttä sylinteriä $\S^1\times I$, missä $I\subset\R$, eli Möbius-nauhaa.
-\begin{figure*}
+\begin{figure*}[hb!]
     \centering
     \includegraphics[width=0.5\textwidth]{figures/mobius-nauha.pdf}
     \caption{Möbius-nauha.}
@@ -77,7 +77,7 @@ Siinä missä kuitukimppu yleistää topologisen tulon, kuidutus yleistää kuit
     \end{itemize}
 \end{maaritelma}
 Yksinkertainen esimerkki saadaan käyrästä $\R^3$:ssa. Sen putkiympäristö on käyrää seuraileva kolmiulotteinen mato, jonka poikkileikkaukset ovat tasojoukkoja, joiden muoto vaihtelee, mutta käyrän suuntaisesti aina sileästi. Käyrän putkiympäristön läpileikkaus ei välttämättä ole täydellinen ympyrälevy keskusakselin (käyrän) ympäri, mutta topologisesti se on aina ympyrälevy. Esimerkki kuvassa~\ref{kuva:putkiympäristö}.
-\begin{figure*}
+\begin{figure*}[h!]
     \centering
     \includegraphics[width=0.5\textwidth]{figures/putkiympäristö.pdf}
     \caption{3-monistoon upotettu suljettu käyrä, jolle piirretty pätkä mielivaltaista putkiympäristöä.}
@@ -141,7 +141,7 @@ Kenties tärkein homologian sovellutus tässä työssä on vielä esittelemätt�
     \end{equation*}
     Ryhmä $H_1$ selittyy sillä, että toruksen pinnalle voi piirtää kaksi silmukkaa, joita ei voida muuntaa toisikseen: toruksen ison akselin ympäri, sekä toruksen paksuutta pitkin. Tämä on havainnollistettu kuvassa~\ref{kuva:toruksen-homologia-akselit}
 \end{esimerkki}
-\begin{figure*}
+\begin{figure*}[h]
     \centering
     \includegraphics[width=0.5\textwidth]{figures/toruksen-homologia-akselit.pdf}
     \caption{Toruksen kaksi homologia-akselia.}
@@ -209,10 +209,10 @@ Tästä lähtien tarkastellaan yksinomaan Seifert-kuidutettuja avaruuksia ja Sei
 \begin{esimerkki}
     $\S^3$ on Seifert-monisto, koska $\S^3\approx\TT^2\cup\TT^2$. Tarkalleen ottaen $\S^3$ saadaan pujomalla yhteen kaksi triviaalia solmua $(\S^3,\S^1)$. Siis $\S^3$ voidaan hajottaa kahteen joukkoon $\S^3\setminus\S^1$, joille pätee $\S^3\setminus\S^1\approx\interior\T^2$.
 \end{esimerkki}
-\begin{figure*}
+\begin{figure*}[h]
     \centering
     \includegraphics[width=0.5\textwidth]{figures/torus-kuitukimppu.pdf}
-    \caption{Torus koostuu erillisistä ympyröistä: $\T^2=\bigsqcup_{p\in \D^2}\{p\}\times\S^1$.}
+    \caption{Torus koostuu erillisistä ympyröistä: $\TT^2=\bigsqcup_{p\in \D^2}\{p\}\times\S^1$.}
     \label{kuva:torus-kuitukimppu}
 \end{figure*}
 \begin{esimerkki}
@@ -234,7 +234,7 @@ Edellä on jo esitetty, että $\S^3=\TT^2\sqcup\TT^2$, kun $\TT^2$ ovat triviaal
     \emph{Seifert-kuidutus} on 3-monisto $\Sigma$, jolla on jatkuva kuvaus $\pi:\Sigma\to B$ siten, että kaikille $x\in B$ on olemassa ympäristö $U_x\subset B$ siten, että $\pi^{-1}(U_x)$ on isomorfinen jonkin epätriviaalisti kuidutetun toruksen sisukseen.
 \end{maaritelma}
 \begin{maaritelma}
-    Seifert-kuidutuksen $\pi:\Sigma\to B$ kuitu $\pi^{-1}(b)$ on \emph{säännöllinen} tai \emph{tyypillinen kuitu}, jos viereiset kuidut ``näyttävät samalta''. Siis, jos $\pi\vert_{\pi^{-1}[U]}:\pi^{-1}[U]\to U$ on paikallisesti triviaali sileä kuidutus jollekin ympäristölle $U$, $b\in U\subset B$, niin $\pi^{-1}(b)$ on säännöllinen tai tyypillinen kuitu. Jos sopivaa ympäristöä $U$ ei ole, $\pi^{-1}(b)$ on \emph{erityiskuitu}.
+    Seifert-kuidutuksen $\pi:\Sigma\to B$ kuitu $\pi^{-1}(b)$ on \emph{säännöllinen} tai \emph{peruskuitu}, jos viereiset kuidut ``näyttävät samalta''. Siis, jos $\pi\vert_{\pi^{-1}[U]}:\pi^{-1}[U]\to U$ on paikallisesti triviaali sileä kuidutus jollekin ympäristölle $U$, $b\in U\subset B$, niin $\pi^{-1}(b)$ on säännöllinen tai peruskuitu. Jos sopivaa ympäristöä $U$ ei ole, $\pi^{-1}(b)$ on \emph{erityiskuitu}.
 \end{maaritelma}
 Työn kannalta erityisen tärkeä Seifert-kuidutuksen erityistapaus on $\S^3$:n kuidutus $\S^1$-kuiduilla. Tämä muotoillaan seuraavassa lauseessa, jonka todistuksen keskeiset elementit ammentavat lähteestä \citep{Saveliev2002}, pääosin osiosta 1.1.
 \begin{lause}

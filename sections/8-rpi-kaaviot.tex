@@ -1,5 +1,6 @@
 \section{RPI-kaaviot äärettömyydessä}
-Tässä osiossa rakennetaan edellisten avulla ensin RPI-kaaviot ja sitten päätulos.
+Tässä osiossa rakennetaan edellisten avulla ensin RPI-kaaviot ja sitten päätulos. Polynomin $f:\C^2\to\C$ käyrälle $V(f)$ voidaan määrittää äärettömyyslinkki $S^3\cap V(f)$, missä $S^3=\partial N(\P^1)$. Äärettömyyslinkillä on samat ominaisuudet kuin linkeillä $\S^3\cap V(f)$. RPI-pujoskaaviot ovat pujoskaavioita, jotka toteuttavat RPI-ehdot. Tässä osiossa todistetaan päätulos, jonka mukaan käyrillä, äärettömyyslinkeillä ja RPI-pujoskaavioilla on kiinteä yhteys.
+
 
 \subsection{Säännölliset ja kiitettävät käyrät}
 Mielenkiintoisten polynomeja ja solmuja yhdistelevien tuloksien saavuttamiseksi on luonnollisestikin hyödyllistä rajoittaa tarkasteltavia polynomeja. Olkoon $f:\C^2\to\C$ polynomi.
@@ -15,7 +16,7 @@ Mielenkiintoisten polynomeja ja solmuja yhdistelevien tuloksien saavuttamiseksi 
 \end{maaritelma}
 Intuitiivisesti ajatellen säännöllinen kuitu on kuitu, jonka lähiympäristössä muut kuidut näyttävät samanlaisilta.
 \begin{esimerkki}
-    Olkoon $\S^3$ 3-pallo kuidutuksella $\pi_{k_1,k_2}:\S^3\to\S^2$. Oletetaan tyypillinen stereografinen projektio $\S^2=\P^1$. Tällöin erityiskuidut vastaavat kuituja $\pi_{k_1,k_2}^{-1}(0)$ ja $\pi_{k_1,k_2}^{-1}(\infty)$ ja ne ovat epäsäännöllisiä, jos niiden kertoimet ovat epätriviaaleja: $k_1\ne1,k_2\ne1$. Tyypilliset kuidut ovat puolestaan säännöllisiä.
+    Olkoon $\S^3$ 3-pallo kuidutuksella $\pi_{k_1,k_2}:\S^3\to\S^2$. Oletetaan tavallinen stereografinen projektio $\S^2=\P^1$. Tällöin erityiskuidut vastaavat kuituja $\pi_{k_1,k_2}^{-1}(0)$ ja $\pi_{k_1,k_2}^{-1}(\infty)$ ja ne ovat erityisiä, jos niiden kertoimet ovat epätriviaaleja: $k_1\ne1,k_2\ne1$. Peruskuidut ovat puolestaan säännöllisiä.
 \end{esimerkki}
 Polynomilla $f$ on vain äärellinen määrä äärettömyydessä epäsäännöllisiä kuituja johtuen siitä, että polynomi voi hajaantua äärettömyyteen asymptoottisesti vain äärellisen monella tavalla. Toisaalta säännölliset kuidut ovat aina isotooppisia keskenään ja määrittelevät siten saman linkin.
 \begin{maaritelma}[Säännöllinen äärettömyyslinkki]
@@ -27,6 +28,7 @@ Polynomilla $f$ on vain äärellinen määrä äärettömyydessä epäsäännöl
 \begin{maaritelma}[Säännöllinen käyrä]
     Polynomia $f$ vastaava algebrallinen käyrä $V(f)=f^{-1}(0)$ on säännöllinen, jos se on säännöllinen kuitu.
 \end{maaritelma}
+
 
 \subsection{Algebrallisen käyrän pujoskaavio}
 Määritellään ensin juurretut kaaviot. Usein hyödyttää käsitellä juurrettuja pujoskaavioita, joilla on jokin juurisilmu. Tässä työssä käsitellyn teorian kontekstissa ei ole matemaattisesti oikeaa tapaa määrittää, minkä silmuista pitäisi olla kaavion juuri. Juuren valinta on siis epämatemaattinen ja perustuu johonkin intuitivistiseen syyhyn (joka yleensä on kontekstista selvä).
@@ -52,7 +54,7 @@ Rajoittamalla tutkimus sopivan hyvin käyttäytyviin kaavioihin löytyy yksinker
         \item kaikki kaarideterminantit ovat negatiivisia.
     \end{enumerate}
 \end{maaritelma}
-En ole ihan varma tajusinko tämän oikein (\citep{Neumann1989} sivun 449 loppu, 450 alku, ennen lausetta 2). RPI-pujoskaavion $\Omega$ jokaiseen silmuun ja lehteen, joilla ei ole omaa komponenttia, voidaan assosioida virtuaalikomponentti. Koska $\Omega$ esittää pujoslinkkiä, kyseinen linkki voidaan koostaa triviaaleista epäsolmuista yksinkertaisilla pujosoperaatioilla.
+RPI-pujoskaavion $\Omega$ jokaiseen silmuun ja lehteen, joilla ei ole omaa komponenttia, voidaan liittää virtuaalikomponentti.
 \begin{maaritelma}[Virtuaalikomponentti]
     Puretaan RPI-pujoskaavio $\Omega$ osiin ja konstruoidaan se epätriviaaleista epäsolmuista yksinkertaisilla pujosoperaatioilla. Liitetään jokaisessa operaatiossa operoitavaan silmuun $v$ epäsolmu $\solmu_v$, jota ei myöhemmin missään vaiheessa operoida. Tällöin $\solmu_v$ on \emph{virtuaalikomponentti} silmulle $v$ ja $\ell_v=\ell(S_v,\linkki(\Omega))$ on sen linkkiluku pujoslinkin kanssa.
 \end{maaritelma}
@@ -63,6 +65,7 @@ Algebrallisten käyrien kannalta kiinnostavaa on ymmärtää, miten käyrä käy
 \begin{maaritelma}
     Olkoon $f:\C^2\to\C$ polynomi upotuksella $\C^2\hookrightarrow\P^2$. Olkoon $N(\P^1)$ äärettömyyshorisontin putkiympäristö. Tällöin $\partial N(\P^1)\cap V(f)$ on $f$:n \emph{äärettömyyslinkki}.
 \end{maaritelma}
+Nyt voidaan viimein antaa päätulos. Tuloksen todistus on jaettu kahteen osaan $(i)$ ja $(ii)$.
 \par\vspace{\topsep}
 \noindent
 \textbf{Lause \ref{lause:päätulos}.} \emph{(i) Pelkistetty algebrallinen käyrä $V\subset\C^2$ jollakin upotuksella $\C^2\subset\P^2$ määrittää RPI-pujoskaavion $\Omega$ $V$:n äärettömyyslinkille. Äärettömyyspisteiden lukumäärälle pätee $n_\infty(V)=n$, missä $n$ on kaavion juurisilmun valenssi. Lisäksi $\deg(V)=\ell_\text{juuri}$, jossa $\ell_\text{juuri}$ on juuren (virtuaalisen) komponentin linkkiluku äärettömyyslinkin kanssa. \sout{Jos $V$ on säännöllinen käyrä, $\Omega$ on säännöllinen pujoskaavio.}}
@@ -197,3 +200,38 @@ Algebrallisten käyrien kannalta kiinnostavaa on ymmärtää, miten käyrä käy
     \end{tikzpicture} 
     esittävän käyrän $C_i\cup\P^1$ linkkiä singulariteetissa $y_i\in\P^1$. Merkitään $C=\bigcup_{i=1}^n C_i$. Tällöin $\Omega$ on käyrän $V=C\cap(\P^2-\P^1)$ äärettömyyslinkin osalinkki.
 \end{proof}
+
+
+\subsection{Esimerkki käyrän luokittelusta}
+Olin suunnitellut tähän esimerkkiä. Poimin polynomin hatusta. Jos on jotain ehdotuksia, otan mielelläni vastaan.
+
+Olkoon $f(x,y)=x^3y^2+x^2y+y$. Projektiivinen polynomi $F$ puolestaan on
+\begin{equation*}
+    F(X,Y,Z)=X^3Y^2+X^2YZ^2+YZ^4.
+\end{equation*}
+$F$ leikkaa $\P^1$:n pisteissä $F(X,Y,0)=X^3Y^2=0$, jotka ovat $[1:0:0]$ ja $[0:1:0]$. Osittaisderivaatat ovat
+\begin{align*}
+    \partial_XF(X,Y,Z)&=3X^2+2XYZ^2 \\
+    \partial_YF(X,Y,Z)&=2X^3Y+X^2Z^2+Z^4 \\
+    \partial_ZF(X,Y,Z)&=2X^2YZ+4YZ^3
+\end{align*}
+Evaluoituna äärettömyyspisteissä ne ovat
+\begin{table}[htbp]
+    \centering
+    \begin{tabular}{c|c|c}
+        & $[1:0:0]$ & $[0:1:0]$ \\
+        \hline
+        $\partial_XF$ & 1 & 0 \\
+        $\partial_YF$ & 0 & 0 \\
+        $\partial_ZF$ & 0 & 0 \\
+    \end{tabular}
+\end{table}
+Pisteessä $[0:1:0]$ osittaisderivaatat häviävät kokonaan. Selvitetään polynomin Puiseux-laajennukset pisteen ympäristössä. Asetetaan $Y=1$ ja $u=X,v=Z$, jolloin saadaan polynomi
+\begin{equation*}
+    g(u,v)=F(u,1,v)=u^3+u^2v^2+v^4
+\end{equation*}
+$(u,v)$-koordinaatistossa, jonka origo vastaa pistettä $[0:1:0]$. Polynomin ainoa Puiseux-laajennus (ainoa haara) on
+\begin{equation*}
+    v=u^
+\end{equation*}
+
