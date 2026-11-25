@@ -1,20 +1,32 @@
 \section{Johdanto}
-Polynomien tutkiminen ja sitä kautta parempi ymmärtäminen on ollut keskeinen matemaatikoiden kiinnostuksen kohde ja matemaattisen innovaation ajuri jo satoja vuosia. Kahden muuttujan polynomin $f\in\K[x,y]$ käytös ymmärretään jo erittäin hyvin. Niitä vastaavat käyrät $V(f)=\{z\in\K^2:f(z)=0\}$ ovat käyttäytymiseltään varsin rajoitettu käyrien luokka. Olennaisesti polynomin luokittelemiseksi riittää tarkistella sen muutamia erityisiä pisteitä, singulariteetteja.
+Polynomien tutkiminen ja sitä kautta parempi ymmärtäminen on ollut keskeinen matemaatikoiden kiinnostuksen kohde ja matemaattisen innovaation ajuri jo satoja vuosia. Kahden muuttujan polynomin $f\in\K[x,y]$ käytös ymmärretään jo erittäin hyvin. Olennaisesti polynomin luokittelemiseksi riittää tarkistella sen muutamia erityisiä pisteitä, singulariteetteja.
 
 Tässä työssä tarkastellaan kompleksiarvoisia polynomeja $f\in\C[x,y]$. Yleisesti polynomin muodosta
 \begin{equation*}
-    f(x,y)=\sum_{k=0}^{n}\alpha_kx^ky^{n-k}
+    f(x,y)=\alpha+\sum_{k=0}^{n}\alpha_kx^ky^{n-k}
 \end{equation*}
-voi päätellä polynomin olevan derivoituva kaikkialla, mutta sen käyrä $V(f)$ ei siltikään ole silti sileä kaikkialla. Polynomin singulariteeteiksi kutsutaan pisteitä, joissa molemmat osittaisderivaatat häviävät. Osittaisderivaattojen häviäminen sallii käyrälle erittäin epäsäännöllisen käytöksen singulariteetissa: käyrä voi esimerkiksi leikata itseään tai muodostaa kärjen. Singulariteettien ulkopuolella polynomia $f:\C^2\to\C$ vastaava käyrä näyttää paikallisesti kompleksitasolta $\C$. Koska singulariteetin ulkopuolella käyrän käyttäytyminen on hyvin säännöllistä ja kaikille polynomeille yhteistä, voi polynomin ``ekvivalenssiluokan'' päätellä singulariteettien avulla.
+voi päätellä polynomin olevan derivoituva kaikkialla, mutta sen käyrä $V(f)$ ei siltikään ole aina sileä kaikkialla. Polynomin singulariteeteiksi kutsutaan pisteitä, joissa molemmat osittaisderivaatat häviävät. Osittaisderivaattojen häviäminen sallii käyrälle epäsäännöllisen käytöksen singulariteetissa: käyrä voi esimerkiksi leikata itseään tai muodostaa kärjen. Singulariteettien ulkopuolella polynomia $f:\C^2\to\C$ vastaava käyrä näyttää paikallisesti kompleksitasolta $\C$. Koska singulariteetin ulkopuolella käyrän käyttäytyminen on hyvin säännöllistä ja kaikille polynomeille yhteistä, voi polynomin ``ekvivalenssiluokan'' päätellä singulariteettien avulla. Tarkemmin ekvivalenssiluokalla tässä tarkoitetaan \emph{topologista ekvivalenssiluokkaa}. Jos $f(x,y)=a+\sum_{k=0}^na_kx^ky^{n-k}$ ja $g(x,y)=b+\sum_{k=0}^mb_kx^ky^{m-k}$ ovat polynomeja, niin $f\sim g$ täsmälleen silloin, kun
+\begin{equation*}
+    a_k\ne0\Leftrightarrow b_k\ne0.
+\end{equation*}
+Tällöin tietysti $n=m$ ja polynomeissa $f,g$ esiintyvät täsmälleen samat monomit $x^ky^{n-k}$, mutta mahdollisesti eri kertoimin.
 
-Työssä esitellään yhteys algebrallisen käyrän singulariteettien ja solmuteorian välillä. Jokaiselle käyrän pisteelle on määriteltävissä solmu tai linkki, jonka muodosta voidaan päätellä, onko piste singulariteetti ja minkälainen. Yhteys käyttää hyväkseen käyrän \emph{äärettömyyslinkkiä}, joka kuvaa polynomin käytöstä äärettömyydessä. Äärettömyyslinkki tarkoittaa kolmiulotteisessa avaruudessa elävää käyrää $S^3\cap V(f)$, missä $S^3$ on projektiivisen avaruuden $\C\P^2$ horisontin $\C\P^1$ ympäristön reuna. Kappaleissa 2 ja 3 esitellään monistot, algebralliset käyrät ja projektiiviset avaruudet.
+Kaikille algebrallisen käyrän pisteille on määriteltävissä solmu tai linkki, jonka muodosta voidaan päätellä, onko piste epäsingulaarinen, vai singulariteetti, ja tarkemmin vielä singulariteetin tyyppi. Tätä yhteyttä käytetään määrittelemään käyrälle \emph{äärettömyyslinkki}, joka kuvaa polynomin käytöstä äärettömyydessä. Äärettömyyslinkki tarkoittaa kolmiulotteisessa avaruudessa elävää käyrää $S^3\cap V(f)$, missä $S^3$ on projektiivisen avaruuden $\C\P^2$ horisontin $\C\P^1$ putkiympäristön $N(\C\P^1)$ reuna. 
 
-Solmuteorian perusteet laaditaan kappaleessa 5 ja kappaleessa 6 esitellään pujoskaavio, tapa esittää hyvin monimutkaisia solmuja yksinkertaisilla puuverkoilla. Kappaleessa 7 rakennetaan yhteys algebrallisten käyrien ja solmuteorian välillä. 
+Kappaleissa 2 ja 3 esitellään monistot, algebralliset käyrät ja projektiiviset avaruudet. Kappaleessa 4 esitellään algebrallisen topologian perusmääritelmiä ja tarkastellaan geometrisen topologian perustuloksia, tärkeimpänä 3-pallon $\S^1$-kuidutusta. Solmuteorian perusteet esitellään kappaleessa 5 ja kappaleessa 6 esitellään pujoskaavio, tapa esittää hyvin monimutkaisia solmuja yksinkertaisilla puuverkoilla. Kappaleessa 7 rakennetaan yhteys algebrallisten käyrien ja solmuteorian välillä. 
 
-Viimein kappaleessa 8 esitellään työn päätulos, joka koskee RPI-kaavioita. Käyrän äärettömyyslinkkiä esittävä pujoskaavio täyttää RPI-ehdot (Reverse Puiseux Inequalities), mikä osoitetaan työn päätuloksessa. Lisäksi osoitetaan, että mielivaltainen pujoskaavio, joka toteuttaa RPI-ehdot, esittää jonkin polynomin äärettömyyslinkkiä, tai sen osalinkkiä. Täsmällisemmin päätulos on muotoiltu lauseessa~\ref{lause:päätulos}.
+Viimein kappaleessa 8 esitellään työn päätulos, joka koskee RPI-kaavioita. Käyrän äärettömyyslinkkiä esittävä pujoskaavio täyttää RPI-ehdot (Reverse Puiseux Inequalities), mikä osoitetaan työn päätuloksessa. Lisäksi osoitetaan, että mielivaltainen pujoskaavio, joka toteuttaa RPI-ehdot, esittää jonkin polynomin äärettömyyslinkkiä, tai sen osalinkkiä. Täsmällisemmin päätulos on muotoiltu lauseeseen~\ref{lause:päätulos}.
 \begin{lause}
     \label{lause:päätulos}
-    (i) Pelkistetty algebrallinen käyrä $V\subset\C^2$ jollakin upotuksella $\C^2\subset\P^2$ määrittää RPI-pujoskaavion $\Omega$ $V$:n äärettömyyslinkille. Äärettömyyspisteiden lukumäärälle pätee $n_\infty(V)=n$, missä $n$ on kaavion juurisilmun valenssi. Lisäksi $\deg(V)=\ell_\text{juuri}$, jossa $\ell_\text{juuri}$ on juuren (virtuaalisen) komponentin linkkiluku äärettömyyslinkin kanssa. \sout{Jos $V$ on säännöllinen käyrä, $\Omega$ on säännöllinen pujoskaavio.}
+    (i) Pelkistetty algebrallinen käyrä $V\subset\C^2$ jollakin upotuksella $\C^2\subset\P^2$ määrittää RPI-pujoskaavion $\Omega$ $V$:n äärettömyyslinkille. Äärettömyyspisteiden lukumäärälle pätee $n_\infty(V)=n$, missä $n$ on kaavion juurisilmun valenssi. Lisäksi $\deg(V)=\ell_\text{juuri}$, jossa $\ell_\text{juuri}$ on juuren (virtuaalisen) komponentin linkkiluku äärettömyyslinkin kanssa.
 
     (ii) Linkki on jonkin äärettömyyslinkin osalinkki jos ja vain jos sillä on RPI-pujoskaavio.
 \end{lause}
+Tulos on alunperin Walter D. Neumannin \citep[lause 2]{Neumann1989} esittelemä ja tässä työssä on koottu yhteen lähteeseen kanditason lukijalle sopiva pohjatieto aiheen ymmärtämiseksi. Neumann alkuperäisessä tekstissään todisti lisäksi \emph{säännöllisyysehdon} lauseessa~\ref{lause:säännöllisyysehto}.
+\begin{lause}
+    \label{lause:säännöllisyysehto}.
+    (i) Jos $V$ on säännöllinen käyrä, $\Omega$ on säännöllinen pujoskaavio.
+
+    (ii) Jos linkillä on pujoskaavio, se on säännöllisen äärettömyyslinkin, jota vastaava käyrä on kiitettävä, osalinkki. 
+\end{lause}
+Kappaleessa 8 säännöllisyysehtoa tarkastellaan epämuodollisesti, mutta sitä ei tässä työssä todisteta. Todistus on tekninen, eikä anna syvällisempää lisänäkemystä työn olennaisimpaan osaan: polynomien, kuidutusten ja solmuteorian yhteyksiin. Säännöllisyysehdon tarkka todistus löytyy artikkelista \citep{Neumann1989} sivuilta 465-467.

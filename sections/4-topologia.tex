@@ -9,12 +9,16 @@ Tämä osio palvelee kolmea tarkoitusta. Ensimmäiseksi annetaan muodollinen muo
 \label{kpl:kimput}
 Kuitukimppua voidaan pitää topologisten avaruuksien tulon $X\times Y$ yleistyksenä sikäli, että se sallii ``vääntyneen'' tulon. Vektorikimppu on kuitukimpun erityistapaus.
 \begin{maaritelma}[Kuitukimppu]
-    \emph{Kuitukimppu} on nelikko $(E,B,\pi,F)$, missä $E,B$ ja $F$ ovat topologisia avaruuksia ja $\pi:E\to B$ jatkuva surjektio, joka tyydyttää paikallisen triviaaliuden ehdon (alla). Sivu 386 alg. top. kirjasta.
+    \emph{Kuitukimppu} on nelikko $(E,B,\pi,F)$, missä $E,B$ ja $F$ ovat topologisia avaruuksia ja $\pi:E\to B$ jatkuva surjektio, joka tyydyttää paikallisen triviaaliuden ehdon. Projektio $\pi$ on paikallisesti triviaali, jos jokaisella pisteellä $b\in B$ on ympäristö $U$ siten, että on olemassa homeomorfismi $h:\pi^{-1}[U]\to U\times F$ siten että kaavio
+    \begin{equation*}
+        \begin{tikzcd}
+            \pi^{-1}[U] \arrow[r, "h"] \arrow[d, "\pi", swap] & U\times F \arrow[dl, "p"] \\
+            U
+        \end{tikzcd}
+    \end{equation*}
+    kommutoi. Kuvaus $p$ on yksinkertainen projektio $p(u,f)=u$.
 \end{maaritelma}
-\begin{huomautus}
-    Jos $E$ on muotoa $A\times B$, puhutaan ``triviaalista $A$-kimpusta yli $B$:n''.
-\end{huomautus}
-Kuitukimpun pitää olla paikallisesti triviaali eli muistuttaa tavallista tuloa, mutta globaalisti sen geometria voi olla vääntynyt. Kuva~\ref{kuva:mobius-nauha} esittää epätriviaalisti vääntynyttä sylinteriä $\S^1\times I$, missä $I\subset\R$, eli Möbius-nauhaa.
+Kaavion kommutoivuus tarkoittaa, että $h$ kuljettaa jokaisen kuidun $F_b=\pi^{-1}(b)$ homeomorfisesti kuiduksi $\{b\}\times F$. Tällöin kuidut $F_b$ muistuttavat paikallisesti tuloa $B\times F$ (paikallisesti ympäristössä $U$), mutta eivät välttämättä globaalisti. Kuva~\ref{kuva:mobius-nauha} esittää epätriviaalisti vääntynyttä sylinteriä $\S^1\times I$, missä $I\subset\R$, eli Möbius-nauhaa.
 \begin{figure*}[hb!]
     \centering
     \includegraphics[width=0.5\textwidth]{figures/mobius-nauha.pdf}
@@ -22,7 +26,7 @@ Kuitukimpun pitää olla paikallisesti triviaali eli muistuttaa tavallista tuloa
     \label{kuva:mobius-nauha}
 \end{figure*}
 \begin{maaritelma}[Vektorikimppu]
-    Olkoon $M$ topologinen avaruus. Asteen $k$ $\K$-\emph{vektorikimppu} $M$:n yli on jatkuvalla surjektiolla $\pi:E\to M$ varustettu topologinen avaruus $E$ siten, että 
+    Olkoon $M$ topologinen avaruus ja $\K=\R$ tai $\K=\C$. Asteen $k$ $\K$-\emph{vektorikimppu} $M$:n yli on jatkuvalla surjektiolla $\pi:E\to M$ varustettu topologinen avaruus $E$ siten, että 
     \begin{enumerate}
         \item kaikille $p\in M$ kuitu $E_p=\pi^{-1}(p)$ yli $p$:n voidaan varustaa $k$-ulotteisen $\K$-vektoriavaruuden rakenteella ja
         \item kaikille $p\in M$ on olemassa $p$:n ympäristö $U\subset M$ ja homeomorfismi $\Phi:\pi^{-1}(U)\to U\times\K^k$ siten, että
@@ -47,12 +51,12 @@ Siinä missä kuitukimppu yleistää topologisen tulon, kuidutus yleistää kuit
         \item kaikille kuvauksille $\tilde g_0:X\to E$ nostaen $g_0=g(\cdot,0)$:n, eli $p\circ\tilde g_0=g_0$,
     \end{itemize}
     on olemassa homotopia $\tilde g:X\times[0,1]\to E$ nostaen $g$:n (eli $g=p\circ\tilde g$) niin, että $\tilde g_0=\tilde g|_{X\times\{0\}}$. Kommutoiva kaavio havainnollistaa tilanteen:
-    \begin{equation}
+    \begin{equation*}
         \begin{tikzcd}
             X\times\{0\} \arrow[r, "\tilde g_0"] \arrow[d, hook] & E \arrow[d, "\pi"] \\
             X\times[0,1] \arrow[ur, dashrightarrow, "\tilde g"] \arrow[r, "g"] & B
         \end{tikzcd}
-    \end{equation}
+    \end{equation*}
 \end{maaritelma}
 \begin{maaritelma}
     \emph{Kuidutus} on kuvaus $\pi:E\to B$, jolla on homotopinen nosto-ominaisuus kaikkien avaruuksien $X$ suhteen.
@@ -76,7 +80,7 @@ Siinä missä kuitukimppu yleistää topologisen tulon, kuidutus yleistää kuit
         \item on olemassa avoimet joukot $U\subset E$, $V\subset M$ siten, että $0_E[S]\subset U$ ja $S\subset V$ niin, että rajoitus $J|_U$ on diffeomorfismi.
     \end{itemize}
 \end{maaritelma}
-Yksinkertainen esimerkki saadaan käyrästä $\R^3$:ssa. Sen putkiympäristö on käyrää seuraileva kolmiulotteinen mato, jonka poikkileikkaukset ovat tasojoukkoja, joiden muoto vaihtelee, mutta käyrän suuntaisesti aina sileästi. Käyrän putkiympäristön läpileikkaus ei välttämättä ole täydellinen ympyrälevy keskusakselin (käyrän) ympäri, mutta topologisesti se on aina ympyrälevy. Esimerkki kuvassa~\ref{kuva:putkiympäristö}.
+Yksinkertainen esimerkki saadaan käyrästä $\R^3$:ssa. Sen putkiympäristö on käyrää seuraileva kolmiulotteinen täytetty putki, jonka poikkileikkaukset ovat tasojoukkoja, joiden muoto vaihtelee, mutta käyrän suuntaisesti aina sileästi. Käyrän putkiympäristön läpileikkaus ei välttämättä ole täydellinen ympyrälevy keskusakselin (käyrän) ympäri, mutta topologisesti se on aina ympyrälevy. Kuvaan~\ref{kuva:putkiympäristö} on piirretty esimerkki putkiympäristöstä.
 \begin{figure*}[h!]
     \centering
     \includegraphics[width=0.5\textwidth]{figures/putkiympäristö.pdf}
@@ -92,7 +96,7 @@ Yksinkertainen esimerkki saadaan käyrästä $\R^3$:ssa. Sen putkiympäristö on
 
 
 \subsection{Homologiaa pintapuolisesti}
-Homologia on sisällöltään runsas ja tekninen matematiikan osa-alue, jonka tarkoituksena on tutkia topologisten avaruuksien rakennetta ja reikiä. Homologian ehtisi tässä työssä esitellä vain lyhyesti, mikä ei tee aihepiirille oikeutta syvyytensä vuoksi; siispä aiheen esittely ohitetaan tässä työssä, mutta kiinnostunutta lukijaa ohjataan tutustumaan erinomaiseen Hatcherin materiaaliin \citep{Hatcher2002}. Tässä tarkastellaan vain soluhomologiaa, hieman yksinkertaistettua homologian teoriaa.
+Homologia on tekninen ja monikäyttöinen matematiikan työkalu, jonka tarkoituksena on tutkia topologisten avaruuksien rakennetta ja reikiä. Homologian ehtisi tässä työssä esitellä vain lyhyesti, mikä ei tee aihepiirille oikeutta syvyytensä vuoksi; siispä aiheen esittely ohitetaan tässä työssä, mutta kiinnostunutta lukijaa ohjataan tutustumaan erinomaiseen Hatcherin materiaaliin \citep{Hatcher2002}. Tässä tarkastellaan vain soluhomologiaa, hieman yksinkertaistettua homologian teoriaa.
 
 Tässä aliosiossa esitetään kuitenkin lyhyt motivaatio homologialle sekä määritellään pari työssä keskeistä käsitettä. Määritelmät tarjoillaan intuitivistisen selityksen kera, homologiaa tuntematonta lukijaa silmälläpitäen.
 \begin{ajatus}
@@ -154,10 +158,11 @@ Jos $\solmu\subset\T^2$ on toruksen pinnalla kulkeva suljettu, itseään leikkaa
         Y\sim0,\quad P\sim\S^1\qquad H_1(\partial\TT^2)\text{:ssa}; \\
         \ell(Y,\S^1)=1,\quad\ell(P,\S^1)=0,
     \end{align*}
-    missä $\sim$ on isotopiarelaatio (MÄÄRITELMÄ???) ja $\ell(\cdot,\cdot)$ on käyrien linkkiluku (määritelmä~\ref{maar:linkkiluku}).
+    missä $\sim$ on isotopiarelaatio (katso määritelmä~\ref{maar:isotopia}) ja $\ell(\cdot,\cdot)$ on käyrien linkkiluku (määritelmä~\ref{maar:linkkiluku}).
 \end{maaritelma}
 Määritellään lopuksi vielä isotopia. Tyypilliset topologian samankaltaisuuden käsitteet, homologia ja varsinkin homeomorfia, ovat varsin lepsuja. Näiden työkalujen puutteet tulevat ilmeisiksi varsinkin solmuja tarkasteltaessa; kaksi yksiulotteista solmua ovat aina homologisia ja homeomorfisia $\S^1$:een. Isotopia on tiukempi tyyppiluokittelu, joka kykenee erottamaan eri solmut toisistaan.
 \begin{maaritelma}
+    \label{maar:isotopia}
     Olkoot $N,M$ monistoja ja $g,h$ upotuksia $N\xhookrightarrow[]{g,h}M$. Olkoon
     \begin{equation*}
         F:M\times[0,1]\to M
@@ -216,14 +221,14 @@ Tästä lähtien tarkastellaan yksinomaan Seifert-kuidutettuja avaruuksia ja Sei
     \label{kuva:torus-kuitukimppu}
 \end{figure*}
 \begin{esimerkki}
-    Olkoon $\D^2\times[0,1]$ sylinteri. Varustetaan sylinteri relaatiolla $(x,1)\sim(\rho_\alpha x,0)$, jossa $x\in \D^2$ on jokin levyn piste ja $\rho_\alpha$ on kulman $2\pi\alpha$, $\alpha\in\Q\cap[0,1)$ suuruinen käännös keskipisteen $0\in \D^2$ ympäri.
+    \label{esim:torussolmut-kuituina}
+    Olkoon $\D^2\times[0,1]$ sylinteri, joka on upotettu $\R^3$:een standarditavalla, joka puolestaan upotetaan $3$-palloon kompaktisoinnilla $\R\cup\{\infty\}$. Varustetaan sylinteri relaatiolla $(x,1)\sim(\rho_\alpha x,0)$, jossa $x\in \D^2$ on jokin levyn piste ja $\rho_\alpha$ on kulman $2\pi\alpha$, $\alpha\in\Q\cap[0,1)$ suuruinen käännös keskipisteen $0\in \D^2$ ympäri.
 
     Joukko $\D^2\times[0,1]/\sim$ on \emph{vääntynyt torus}. Varustetaan vääntynyt torus projektiolla $\pi:\D^2\times[0,1]/\sim\to\D^2,(x,t)\mapsto(x,0)$, missä $x\in\D^2$ ja $t\in[0,1)$. Tällöin yksittäinen vääntyneen toruksen kuitu on $\pi^{-1}(x)$, missä $x\in\D^2$.
     
-    Vääntyneen Toruksen kaikki kuidut (määrittele) ovat vääntyneitä, lukuun ottamatta keskimmäistä kuitua, joka palaa joka kierroksella lähtöpisteeseensä. Keskikuidun tyyppistä kuitua kutsutaan \emph{erityiskuiduksi}. Muita kuituja kutsutaan \emph{tavallisiksi}.
+    Vääntyneen toruksen kaikki kuidut ovat vääntyneitä, lukuun ottamatta keskimmäistä kuitua, joka palaa joka kierroksella lähtöpisteeseensä. Keskikuidun tyyppistä kuitua kutsutaan \emph{erityiskuiduksi}. Muita kuituja kutsutaan \emph{tavallisiksi}.
 
     Jos $\alpha=l/k$, $\syt(l,k)=1$, toruksen ympäri täytyy kiertää $k$ kertaa, jotta pääsee alkupisteeseen. Tällöin toruksen pienempi akseli kierretään $l$ kertaa. Toisin sanoen tavallinen kuitu on sama kuin $(k,l)$-torussolmu (ks. määritelmä~\ref{maar:torussolmu})! Erityiskuidusta sanotaan, että sen moninkerta on $k$. Tämä johtuu juuri siitä, että kun tavallinen kuitu kierretään kokonaan ympäri, on matkalla $k$ verran 1 toruksen mittaista erityiskuitua.
-    \label{esim:torussolmut-kuituina}
 \end{esimerkki}
 Tällainen keskiakselinsa ympäri vääntynyt torus osoittautuu algebrallisten solmujen kannalta keskeiseksi konstruktioksi, joten sille on hyvä antaa nimi.
 \begin{maaritelma}
@@ -248,7 +253,7 @@ Todistuksessa käytetään yleisiä ryhmäteorian konsepteja ryhmätoimintoa, ki
         \item $\alpha_e(x)=x$ ja
         \item $\alpha_g\circ\alpha_h(x)=\alpha_{gh}(x)$.
     \end{itemize}
-    Usein merkitään $\alpha_g(x)$ asemesta vain $g\wedge x$. Jos $s\in S$ niin $G\wedge s=\{g\wedge s:g\in G\}$ on \emph{kiertorata} $s$:n yli. Huomaa, että $g\wedge s\in S$. Alkion $s\in S$ \emph{vakauttaja} on $G_s=\{g\in G:g\wedge s=s\}$.
+    Usein merkitään $\alpha_g(x)$ asemesta vain $g\boldsymbol{\cdot} x$. Jos $s\in S$ niin $G\boldsymbol{\cdot} s=\{g\boldsymbol{\cdot} s:g\in G\}$ on \emph{kiertorata} $s$:n yli. Huomaa, että $g\boldsymbol{\cdot} s\in S$. Alkion $s\in S$ \emph{vakauttaja} on $G_s=\{g\in G:g\boldsymbol{\cdot} s=s\}$.
 \end{maaritelma}
 \begin{proof}[Lauseen~\ref{lause:s3-kuidutus} analyyttinen todistus]
     Olkoon $\S^3\subset\C^2$ tavallinen yksikköpallo:
@@ -259,9 +264,9 @@ Todistuksessa käytetään yleisiä ryhmäteorian konsepteja ryhmätoimintoa, ki
     \begin{equation*}
         \alpha_t:\S^3\to\S^3:\alpha_t(z,w)=(t^{k_2} z,t^{k_1} w),\quad t\in\S^1.
     \end{equation*}
-    Tämä ryhmätoiminto antaa $\S^3$:lle $\S^1$-kuidutuksen. Pistettä $(z,w)\in\S^3$ vastaava kuitu on kiertorata $\S^1\wedge(z,w)$. Kuidun moninkerta voidaan laskea pisteen vakauttajasta $\S^1_{(z,w)}=\{t\in\S^1:t\wedge (z,w)=(z,w)\}$.
+    Tämä ryhmätoiminto antaa $\S^3$:lle $\S^1$-kuidutuksen. Pistettä $(z,w)\in\S^3$ vastaava kuitu on kiertorata $\S^1\boldsymbol{\cdot}(z,w)$. Kuidun moninkerta voidaan laskea pisteen vakauttajasta $\S^1_{(z,w)}=\{t\in\S^1:t\boldsymbol{\cdot} (z,w)=(z,w)\}$.
     \begin{itemize}
-        \item Jos $z=0$, niin $|w|=1$. Vakauttajan yhtälö on yksinkertaisesti $t\wedge(0,w)=(0,w)$ eli $(0,t^{k_1} w)=(0,w)$, mikä implikoi $t^{k_1}=1$. Ratkaisut vastaavat asteen $k_1$ yksikköjuuria, joita on $k_1$ kappaletta, joten $\S^1_{(0,w)}\cong\Z_{k_1}$. Tämä tarkoittaa, että kiertorata kulkee $k_1$ kertaa ympäri, joten se vastaa moninkerran $k_1$ erityiskuitua.
+        \item Jos $z=0$, niin $|w|=1$. Vakauttajan yhtälö on yksinkertaisesti $t\boldsymbol{\cdot}(0,w)=(0,w)$ eli $(0,t^{k_1} w)=(0,w)$, mikä implikoi $t^{k_1}=1$. Ratkaisut vastaavat asteen $k_1$ yksikköjuuria, joita on $k_1$ kappaletta, joten $\S^1_{(0,w)}\cong\Z_{k_1}$. Tämä tarkoittaa, että kiertorata kulkee $k_1$ kertaa ympäri, joten se vastaa moninkerran $k_1$ erityiskuitua.
         \item Jos $w=0$ niin identtisellä päättelyllä kiertorata vastaa moninkerran $k_2$ erityiskuitua.
         \item Jos $z\ne0\ne w$, niin vakauttajan alkiot tyydyttävät molemmat yhtälöt $t^{k_1}=1$ ja $t^{k_2}=1$. Koska $\syt(k_1,k_2)=1$, on olemassa kokonaisluvut $n_1,n_2$ siten, että $k_1n_2+k_2n_1=1$. Kirjoitetaan
         \begin{equation*}
@@ -276,7 +281,7 @@ Todistuksessa käytetään yleisiä ryhmäteorian konsepteja ryhmätoimintoa, ki
     \end{align*}
     Kuvaus on hyvin määritelty, sillä kaikille $t\in\S^1$ (mistä seuraa $t\ne0$)
     \begin{align*}
-        \pi_{k_1,k_2}(t\wedge(z,w))&=[(t^{k_2} z)^{k_1}:(t^{k_1} w)^{k_2}] \\
+        \pi_{k_1,k_2}(t\boldsymbol{\cdot}(z,w))&=[(t^{k_2} z)^{k_1}:(t^{k_1} w)^{k_2}] \\
         &=[t^{k_1k_2}z^{k_2}:t^{k_1k_2}w^{k_2}] \\
         &=[z^{k_1}:w^{k_2}] \\
         &=\pi_{k_1,k_2}(z,w).
@@ -287,9 +292,7 @@ Annetaan lisäksi topologinen todistus tuomaan lisäperspektiiviä avaruuden rak
 \begin{proof}[Lauseen~\ref{lause:s3-kuidutus} topologinen todistus]
     Olkoon $\tilde{\pi}:E\to\S^2$, $E=\S^2\times\S^1$, $\S^2$:n triviaali $\S^1$-kuidutus. Toisin sanoen, jos $x\in\S^2$, niin $\tilde{\pi}^{-1}(x)\approx\S^1$ on kokonainen ympyrä.
     
-    Jos $\D^2\subset\S^2$, niin $\tilde{\pi}^{-1}[\D^2]\approx\TT\subset E$, missä $\TT$ on täytetty torus. On hyvä huomata, että toruksen poikkilevy on $\D^2$ ja torus kulkee kohtisuorasti $\S^2$:n pinnan läpi.
-
-    Olkoon $\S^1=\partial\D^2$ edellisen levyn reuna. Tällöin $\tilde{\pi}^{-1}[\S^1]\approx\T\subset E$. Toruksen $\T$ poikkilevy on minkä tahansa $x\in\S^1$ kuitu $\tilde{\pi}^{-1}(x)$; siis $\T$:n ympäryspiiri on $\TT$:n pituuspiiri ja toisin päin! Toisaalta silti $\T=\partial\TT$, mutta koska pituus- ja ympäryspiirit ovat vastakkain, $\T$:n ``sisus'' on $\TT$:n ulkopuoli.
+    Jos $\D^2\subset\S^2$, niin $\tilde{\pi}^{-1}[\D^2]\approx\TT\subset E$, missä $\TT$ on täytetty torus. On hyvä huomata, että toruksen $\TT$ poikkilevy on $\D^2$. Olkoon $\S^1=\partial\D^2$ edellisen levyn reuna. Tällöin $\tilde{\pi}^{-1}[\S^1]\approx\T\subset E$. Toruksen $\T$ poikkilevy on minkä tahansa $x\in\S^1$ kuitu $\tilde{\pi}^{-1}(x)$; siis $\T$:n ympäryspiiri on $\TT$:n pituuspiiri ja toisin päin! Toisaalta silti $\T=\partial\TT$, mutta koska pituus- ja ympäryspiirit ovat vastakkain, $\T$:n ``sisus'' on $\TT$:n ulkopuoli.
 
     Tavoitteena on päästä kuvaukseen $\pi:\S^3\to\S^2$. Jos on olemassa jokin hyvä konstruktio $E\leadsto\S^3$, tätä voi käyttää $\tilde{\pi}$:n muuntamiseen $\pi$:ksi. Lemman~\ref{lemma:s3-torushajotus} nojalla $\S^3$ on kahden toruksen yhdiste, joten yritetään liimata kaksi torusta yhteen sopivalla tavalla.
     
@@ -297,7 +300,7 @@ Annetaan lisäksi topologinen todistus tuomaan lisäperspektiiviä avaruuden rak
 
     Jos $x_i\in\S_i^1$, niin määritellään $Y_i=\tilde{\pi}^{-1}(x_i)$. Tällöin $P_i:=\S_i^1$ ja $Y_i$ muodostavat homologiaryhmän $H_1(\T_i)$ kannan, sillä $P_i$ vastaa toruksen $\T_i$ pituuspiiriä ja $Y_i$ ympäryspiiriä.
 
-    Koska $\syt(k_1,k_2)=1$, on Bézout'n lemman nojalla olemassa kokonaisluvut $n_1,n_2$ siten, että
+    Koska $\syt(k_1,k_2)=1$, on Eukleideen algoritmin nojalla olemassa kokonaisluvut $n_1,n_2$ siten, että
     \begin{equation*}
         k_1n_2+k_2n_1=1.
     \end{equation*}
@@ -307,51 +310,95 @@ Annetaan lisäksi topologinen todistus tuomaan lisäperspektiiviä avaruuden rak
         &\Rightarrow\quad d\ |\ 1 \\
         &\Rightarrow\quad d=1.
     \end{align*}
-    Olkoon $C_i=k_iY_i+n_iP_i\subset\T_i$ käyrä. Koska $\syt(k_i,n_i)=1$ pätee, $C_i$ kiertää molemmat toruksen homologia-akselit, jotka kummatkin estävät $C_i$:n typistämisen pisteeksi. $C_i$:n $H_1$-homologialuokka on
+    Olkoon $C_i$ käyrä, jonka homologialuokka on $k_iY_i+n_iP_i\subset\T_i$. Koska $\syt(k_i,n_i)=1$ pätee, $C_i$ kiertää molemmat toruksen homologia-akselit, jotka kummatkin estävät $C_i$:n typistämisen pisteeksi. $C_i$:n $H_1$-homologialuokka on
     \begin{align*}
         [C_i]&=[k_iY_i+n_iP_i] \\
         &=k_i[Y_i]+n_i[P_i]
     \end{align*}
-    Jos pätisi $[C_i]=0$, niin tällöin $C_i$ eläisi hyvin mahdollisesti $\S^3$:ssa, sillä $\S^3$ on yhdesti yhtenäinen avaruus, jossa ei ole reikiä. Siispä strategiamme on liimata $\T_i$ täytetyn toruksen $\TT_i$ reunaan vääntämällä torusta $\TT_i$ siten, että
+    Jos pätisi $[C_i]=0$, niin tällöin $C_i$ eläisi hyvin mahdollisesti $\S^3$:ssa, sillä $\S^3$ on yhdesti yhtenäinen avaruus, jossa ei ole reikiä. Siispä strategiana on liimata $\T_i$ täytetyn toruksen $\TT_i$ reunaan vääntämällä torusta $\TT_i$ siten, että
     \begin{equation*}
-        [k_iY_i+n_iP_i]=[0].
+        [k_iY_i+n_iP_i]=[0]
     \end{equation*}
-    Jos $\T_i$ ja $\TT_i$ liimataan yhteen pintojaan pitkin \emph{ilman vääntöä}, osuu pituuspiiri $P_i\subset\T_i$ jo valmiiksi ympäryspiirin $\mathbf{Y}_i\subset\TT_i$ päälle. Kuitenkin tämä triviaali liimaus jättää ympäryspiirin $Y_i\subset\T_i$ osumaan pituuspiirin $\mathbf{P}_i\subset\TT_i$ päälle ja $[\mathbf{P}_i]\ne[0]$. Tällöin $H_1$-homologialuokka olisi
+    $\TT_i$:n homologialuokassa. Jos $\T_i$ ja $\TT_i$ liimataan yhteen pintojaan pitkin \emph{ilman vääntöä}, osuu pituuspiiri $P_i\subset\T_i$ jo valmiiksi ympäryspiirin $\mathbf{Y}_i\subset\TT_i$ päälle. Kuitenkin tämä triviaali liimaus jättää ympäryspiirin $Y_i\subset\T_i$ osumaan pituuspiirin $\mathbf{P}_i\subset\TT_i$ päälle ja $[\mathbf{P}_i]\ne[0]$. Tällöin $H_1$-homologialuokka olisi
     \begin{align*}
         [C_i]&=k_i[Y_i]+n_i[P_i] \\
         &=k_i[\mathbf{P}_i]+n_i[\mathbf{Y}_i] \\
         &=k_i\Z+n_i[0] \\
         &=k_i\Z\ne[0]
     \end{align*}
-    Määritellään tämän liimauksen sijasta diffeomorfismi $f:\TT_i\to\T_i$ siten, että $f(\mathbf{Y}_i)=C_i$. Tärkeää on, että $f$ tekee liimauksen molemmille toruspareille $i=1,2$ samanaikaisesti. Koska tämä vaikeasti visualisoitava diffeomorfismi identifioi $C_i$:n ja ympäryspiirin $\mathbf{Y}_i$ toisikseen, tulosavaruudessa $C_i$-käyrän $H_1$-homologialuokka on
+    Määritellään tämän liimauksen sijasta diffeomorfismi $f:\TT_i\to\T_i$ siten, että $f(\mathbf{Y}_i)=C_i$. Tärkeää on, että $f$ tekee liimauksen molemmille toruspareille $i=1,2$ samanaikaisesti. Koska tämä vaikeasti visualisoitava diffeomorfismi identifioi $C_i$:n ja ympäryspiirin $\mathbf{Y}_i$ toisikseen, avaruudessa $f^{-1}(C_i)$ on $C_i$-käyrän $H_1$-homologialuokka
     \begin{align*}
         [C_i]&=[k_iY_i+n_iP_i] \\
         &=[\mathbf{Y}_i]=[0].
     \end{align*}
     Nyt kun käsitys oikeaoppisesta liimauksesta on selvillä, on aika liimata torukset yhteen. $\TT_i$ pitää ensin kovertaa avaruudesta, jotta sen vääntäminen ei väännä muuta avaruutta pieleen. Olkoon 
     \begin{align*}
-        E\degree&=E\setminus\text{int}\left(\TT_1\cup\TT_2\right)
+        E\degree&=E\setminus\text{int}\left(\TT_1\sqcup\TT_2\right)
     \end{align*}
     kyseinen ``koverrettu'' avaruus. Seuraavaksi $E\degree$ täytetään toruksilla $\TT_i$, mutta siten, että toruksia väännetään oikein ja ne liimataan edellä määritellyn funktion $f$ osoittamalla tavalla toruksiin $\T_i$. Määritellään täksi avaruudeksi
     \begin{align*}
-        X=(E\degree\sqcup\TT_1\sqcup\TT_2)/\sim,
+        X=(E\degree\cup\TT_1\cup\TT_2)/\sim,
     \end{align*}
     missä $x\sim y$, jos $f(x)=y$ ($x,y\in E$). Liimausoperaatio on tällöin kuvaus
     \begin{align*}
-        L:E\degree\sqcup\TT_1\sqcup\TT_2\to X.
+        L:E\degree\cup\TT_1\cup\TT_2\to X.
     \end{align*}
     Määritellään nyt kuvaus $\pi:X\to\S^2$ siten, että
     \begin{itemize}
         \item kaikille $x\in E\degree$ pätee $\pi\circ L(x)=\tilde{\pi}(x)$ ja
-        \item kaikille $x\in\T_i$ pätee $\pi\circ g(x)=P(x)$, missä $P$ on projektio
+        \item kaikille $x\in\TT_i$ pätee $\pi\circ L(x)=P(x)$, missä $P$ on projektio
         \begin{align*}
             P:\D_i^2\times\S^1&\to\D_i^2 \\
             (d,s)&\mapsto(d).
         \end{align*}
     \end{itemize}
-    Todistetaan lopuksi, että $X=\S^3$. Edellä jo todistettiin, että käyrän $C_i$ homologialuokka on $X$:ssä triviaali.
+    Todistetaan lopuksi, että $X=\S^3$. Käytetään tässä taas hyväksi 3-pallon torushajotelmaominaisuutta: tavoitteena on osoittaa, että $X=V_1\cup V_2$, missä $V_1,V_2$ ovat toruksia, jotka liimataan siten, että pituus- ja leveyspiirit osuvat päällekäin.
+    
+    Huomataan, että $E\degree\approx\T^2\times[0,1]$. Merkitään nyt
+    \begin{align*}
+        V_1&=\TT_1\cup_f(\T^2\times[0,1/2]) \\
+        V_2&=\TT_2\cup_f(\T^2\times[1/2,1]),
+    \end{align*}
+    missä $\cup_f$ merkitsee $f$:n määrittelemällä väännöllä toteutettua liimausta (kuten $X$:n määritelmässä). Nyt topologisesti $V_1\approx\TT_1$, koska ylimääräinen osa $\T^2\times[0,1/2]$ on vain ylimääräinen kuori täytetylle torukselle $\TT_1$:
+    \begin{align*}
+        \T^2\times[0,1/2]&=(\T^2\times\{0\})\cup(\T^2\times(0,1/2]) \\
+        &=(\partial\TT_1)\cup(\T^2\times(0,1/2]).
+    \end{align*}
+    Toisin sanoen $V_1$ on vain täytetty torus $\TT_1$, jonka kuorta on paksunnettu välin $[0,1/2]$ mittaiseksi, ollen siis yhä topologisesti vain $\TT_1$. Samaa päättelyä käyttäen tietysti $V_2\approx\TT_2$. Nyt riittää enää osoittaa, että $V_1\cup V_2$ on 3-pallo, mikä tapahtuu, jos liimauksessa ympäryspiirit osuvat pituuspiirien kanssa päällekkäin. Merkitään $V_i$:n ympärys- ja pituuspiirejä $\mathbf{Y}_i,\mathbf{P}_i$, kuten merkittiin $\TT_i$:n tapauksessa. Viedään ympäryspiirit $V_1$:tä ja $V_2$:ta yhdistävän sylinterin keskivaiheille $\T^2\times\{1/2\}$. Tällöin
+    \begin{align*}
+        \mathbf{Y}_1&=k_1Y_1+n_1P_1=k_1Y+n_1P \\
+        \mathbf{Y}_2&=k_2Y_2+n_2P_2=-k_2Y+n_2P,
+    \end{align*}
+    missä $Y,P$ ovat sylinterin toruksen $\T^2\times\{1/2\}$ ympärys- ja pituuspiirit. Huomataan, että koska $Y_1,Y_2$ vastaavat levyjen $\D_1,\D_2$ reunoja, jotka ovat eri puolilla alkuperäistä 2-palloa $\S^2$ tulossa $\S^2\times\S^1$, niin kun $Y_1=Y$, pätee $Y_2=-Y$. Enää riittää vain osoittaa, että $\mathbf{Y}_1,\mathbf{Y}_2$ leikkaavat toisensa täsmälleen kerran. Huomataan, että 
+    \begin{equation*}
+        \T^2\times\{1/2\}\approx\T^2\approx\R^2/\Z^2,
+    \end{equation*}
+    jolloin piirejä $\mathbf{Y}_1,\mathbf{Y}_2$ voidaan tarkastella yksinkertaisesti reaalitason käyrinä, kun $Y,P$ ovat tason virittävät kohtisuorat vektorit. Käyrät leikkaavat vain kerran, kun ne osuvat samaan pisteeseen modulo $\Z^2$, eli
+    \begin{align*}
+        s\mathbf{Y}_1-t\mathbf{Y}_2&\equiv0\pmod{\Z^2} \\
+        (k_1s+k_2t,n_1s-n_2t)&\equiv0\pmod{\Z^2}.
+    \end{align*}
+    Saadaan yhtälöryhmä
+    \begin{align*}
+        \begin{cases*}
+            k_1t+k_2t\equiv0\pmod{\Z} \\
+            n_1s-n_2t\equiv0\pmod{\Z}
+        \end{cases*}
+        \Leftrightarrow
+        \begin{cases*}
+            k_1n_2s+k_2n_2t\equiv0\pmod{\Z} \\
+            k_2n_1s-k_2n_2t\equiv0\pmod{\Z}
+        \end{cases*}.
+    \end{align*}
+    Laskemalla yhtälöt yhteen saadaan
+    \begin{equation*}
+        \underbrace{(k_1n_2+k_2n_1)}_{=1}s\equiv0\pmod{\Z}
+    \end{equation*}
+    eli $s\in\Z$. Kertomalla ensimmäinen ja toinen yhtälö luvuilla $n_1,k_1$ ja laskemalla yhteen voidaan samoin osoittaa, että $t\in\Z$. Koska lisäksi $s,t\in[0,1)$, niin ainoa ratkaisu on $s=t=0$. Käyrät leikkaavat siis täsmälleen origossa, eli yhdessä ainoassa pisteessä. Täten $V_1\cup V_2=\S^3$ eli $X=\S^3$. $X$:n erityiskuidut ovat $\mathbf{Y}_1,\mathbf{Y}_2$.
 
-    Tämän työn sisällön kannalta kohtuullisilla esitietovaatimuksilla ei ole mahdollista perustella, että $X$:n homologiaryhmän $H_1$ triviaalius on lisäksi \emph{riittävä} ehto siihen, että liimauksen jälkeinen avaruus olisi $\S^3$. Edistyneempien 3-monistojen teorian tulosten mukaan mielivaltainen 3-monisto voidaan hajottaa osiin, jotka kuuluvat käytännössä kahdeksaan 3-monistojen luokkaan. Näiden tulosten mukaan homologista 3-palloa $Z\ne\S^3$ ei ole mahdollista konstruoida vain kahdesta niinkin yksinkertaisesta kappaleesta kuin toruksesta. Siispä todellakin $X=\S^3$.
-
-    Voidaan siis todeta, että $\pi$ on kaivattu kuvaus $\pi_{k_1,k_2}$ ja erityiskuidut, joiden moninkerrat ovat $k_i$, ovat torusten $\TT_i$ keskiakselit.
+    Huomautetaan vielä lopuksi, että
+    \begin{align*}
+        k_2\mathbf{Y}_1+k_1\mathbf{Y}_2=(k_2k_1-k_1k_2)Y+(k_1n_2+k_2n_1)P=P.
+    \end{align*}
+    Siis pituuskuitu on toruksella $\T^2\times\{1/2\}$ homologialuokaltaan $k_2\mathbf{Y}_1+k_1\mathbf{Y}_2$. Nyt $X$:n erityiskuitujen moninkerrat ovat $k_1,k_2$ ja $\pi_{k_1,k_2}$ on kaivattu kuvaus.
 \end{proof}

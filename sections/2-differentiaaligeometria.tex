@@ -1,7 +1,7 @@
 \section{Differentiaaligeometriaa}
-Käyrien muodostamien linkkien tutkimiseen tarvitaan (sileiden) monistojen teoriaa. Monistot ovat geometrisia rakenteita, jotka muistuttavat paikallisesti euklidista avaruutta, mutta yleistyvät avaruuksiin, jotka ovat \emph{globaalisti vääntyneitä}, mikä ilmenee paremmin pian. Algebrallisten solmujen kannalta tämä on olennaista, sillä solmujen tutkimista helpottaa niiden upottaminen monistoon. Tässä työssä noudatetaan lähteen \citep{Lee2012} merkintätapoja.
+Käyrien muodostamien linkkien tutkimiseen tarvitaan (sileiden) monistojen teoriaa. Monistot ovat geometrisia rakenteita, jotka muistuttavat paikallisesti euklidista avaruutta, mutta yleistyvät avaruuksiin, jotka ovat \emph{globaalisti vääntyneitä}. Algebrallisten solmujen kannalta tämä on olennaista, sillä solmujen tutkimista helpottaa niiden upottaminen monistoon. Tässä työssä noudatetaan lähteen \citep{Lee2012} merkintätapoja.
 \begin{huomautus}
-    Tässä osiossa, kuten kirjallisuudessa yleisesti, käsitellään $\R$-monistoja, vaikka työ muuten käsittelee $\C$-käyriä. Monistojen teoria sellaisenaan ei kuitenkaan välitä skalaareiden reaalisuudesta ja isomorfia $\C\cong\R^2$ sallii teorian siirtämisen kompleksiluvuille.
+    Tässä osiossa, kuten kirjallisuudessa yleisesti, käsitellään $\R$-monistoja, vaikka työ muuten käsittelee $\C$-käyriä. Monistojen teoria sellaisenaan ei kuitenkaan välitä skalaareiden reaalisuudesta ja isomorfia $\C\cong\R^2$ sallii teorian siirtämisen kompleksiluvuille, mutta kompleksilukujen tapauksessa koordinaattikartoilta vaaditaan usein holomorfista yhteensopivuutta.
 \end{huomautus}
 
 \subsection{Sileät monistot}
@@ -35,23 +35,23 @@ Sileä monisto on sellainen monisto, joka ei ole missään kohdin ``rutussa'', j
     Jos $U\subset\R^n,V\subset\R^m$, funktio $f:U\to V$ on \emph{sileä}, jos sen jokaisella komponenttifunktiolla on jatkuvat asteen $n$ osittaisderivaatat kaikilla $n\in\N$.
 \end{maaritelma}
 \begin{maaritelma}
-    Kuvaus $f:A\to B$ on \emph{diffeomorfismi}, jos $f$ on bijektio ja $f$ ja $f^{-1}$ ovat sileitä.
-\end{maaritelma}
-\begin{maaritelma}
     Moniston $M$ \emph{atlas} $\mathcal{A}$ on kokoelma karttoja $\{(U_i,\varphi_i)\}_{i\in I}$ siten, että karttojen lähtöjoukot peittävät moniston $M$: kaikille $p\in M$ on olemassa $i\in I$, jolle $p\in U_i$. Jos koordinaattikartat ovat pareittain sileästi yhteensopivia, eli
     \begin{equation*}
         \varphi_j\circ\varphi_i^{-1}:\varphi_i(U_i\cap U_j)\to\varphi_j(U_i\cap U_j)
     \end{equation*}
     tai $U_i\cap U_j=\emptyset$, niin $\mathcal{A}$ on \emph{sileä atlas}.
 \end{maaritelma}
-\begin{figure*}[h]
-    \centering
-    \includegraphics[width=0.5\textwidth]{figures/monisto-ja-koordkartat.pdf}
-    \caption{Abstrakti 2-monisto ja kaksi sileästi yhteensopivaa karttaa.}
-    \label{kuva:monisto-ja-kaksi-karttaa}
-\end{figure*}
+%\begin{figure*}[h]
+%    \centering
+%    \includegraphics[width=0.5\textwidth]{figures/monisto-ja-koordkartat.pdf}
+%    \caption{Abstrakti 2-monisto ja kaksi sileästi yhteensopivaa karttaa.}
+%    \label{kuva:monisto-ja-kaksi-karttaa}
+%\end{figure*}
 \begin{maaritelma}
     Monisto $M$ on \emph{sileä monisto}, jos sillä on sileä atlas.
+\end{maaritelma}
+\begin{maaritelma}
+    Kuvaus $f:M\to N$ on \emph{diffeomorfismi}, jos $M$ ja $N$ ovat sileitä monistoja, $f$ on bijektio ja $f$ ja $f^{-1}$ ovat sileitä.
 \end{maaritelma}
 
 \subsection{Tangenttiavaruus}
@@ -82,6 +82,7 @@ Joissakin tapauksissa hyödyllinen on myös konsepti, joka niputtaa kaikki tange
         TM=\bigsqcup_{p\in M}T_pM.
     \end{equation*}
 \end{maaritelma}
+(Sileän) moniston tangenttikimppu on (sileä) monisto. Monissa käytännön tapauksissa $TM=M\times\R^n$, kun $\dim M=n$. Vaikka tämä ei yleisesti päde, $\dim TM=2\dim M$ aina. Esimerkiksi ympyrän tangenttikimppu on äärettömän pitkä ontto lieriö.
 
 
 \subsection{Suunnistus vektoriavaruudessa ja monistossa}
@@ -125,7 +126,7 @@ Sellaisenaan tämä ei ole järin hyödyllinen määritelmä, sillä suunnistus 
 
 Moniston globaalin suunnistuksen määrittelemiseksi tarvitaan vielä pari konseptia. Intuitiivisesti moniston suunnistukseen liittyy aina jonkinlainen jatkuva ``virtaus'', joka määrittää postiivisen suunnan. Määritellään tämä virtaus vektorikenttien avulla.
 \begin{maaritelma}
-    Moniston $M$ \emph{vektorikenttä $X$} on sileä kuvaus $X: M \to TM$, jossa $TM$ on moniston $M$ tangenttikimpu (ks. kappale~\ref{kpl:kimput}), siten että
+    Moniston $M$ \emph{vektorikenttä $X$} on kuvaus $X: M \to TM$, jossa $TM$ on moniston $M$ tangenttikimpu (ks. kappale~\ref{kpl:kimput}), siten että
     \begin{equation*}
         \pi\circ X=\text{id}_M,
     \end{equation*}
@@ -137,10 +138,10 @@ On hyvä huomata, ettei edellä määritetty vektorikenttä ole vielä \emph{sil
 \end{maaritelma}
 Paikallinen kehys on siis jokin moniston avoin osajoukko, johon voi määrittää vektorikentän, jonka virtaus ``täyttää'' kaikki moniston $n$ ulottuvuutta.
 \begin{maaritelma}
-    Olkoon $(e_i)$ tangenttikimpun $TM$ paikallinen kehys. Tällöin $(e_i)$ on \emph{(positiivisesti) suunnistettu}, jos $(e_1|_p,\dots,e_n|p)$ on (positiivisesti) suunnattu $T_pM$:n kanta kaikilla $p\in U$.
+    Olkoon $(e_i)$ tangenttikimpun $TM$ paikallinen kehys. Tällöin $(e_i)$ on \emph{(positiivisesti) suunnistettu}, jos $(e_1|_p,\dots,e_n|_p)$ on (positiivisesti) suunnattu $T_pM$:n kanta kaikilla $p\in U$.
 
     Pisteittäinen suunnistus on \emph{jatkuva}, jos jokainen $p\in M$ on jossakin suunnistetussa kehyksessä.
 
     Moniston $M$ \emph{suunnistus} on jatkuva pisteittäinen suunnistus.
 \end{maaritelma}
-Toisin sanoen $M$ on suunnistettu, jos sillä on olemassa avoin peite $\mathcal{D}=\{U_p\}_{p\in M}$, jossa jokainen $U_p$ on sikäli erityinen, että se on paikallinen kehys. Tätä peitettä voikin ajatella avoimen peitteen asemesta erilaisena \emph{$n$-ulotteisen virtauksen peitteenä}. Selvästi jos monistolla on kaikissa pisteissä $n$-ulotteinen virtausalkio, jonka suunta ja muoto on yhdenmukainen läheisten pisteiden virtausalkioiden kanssa, on mielekästä sanoa monistolla olevan (globaali) ``suunnistus''.
+Toisin sanoen $M$ on suunnistettu, jos sillä on olemassa avoin peite $\mathcal{D}=\{U_p\}_{p\in M}$, jossa jokainen $U_p$ on sikäli erityinen, että se on paikallinen kehys, ja avoimet ympäristöt $U_p$ ovat suunnistuksiltaan yhteensopivia. $U_p$ ja $U_q$ ovat suunnistuksiltaan yhteensopivia, jos leikkauksessa $U_p\cap U_q$ koordinaattimuunnos $\phi_q\circ\phi_p^{-1}$ säilyttää kehyksen positiivisen suunnistuksen. Jos paikallista kehystä ajattelee $n$-ulotteisena virtausalkiona, selvästi jos monistolla on kaikissa pisteissä $n$-ulotteinen virtausalkio, jonka suunta ja muoto on yhdenmukainen läheisten pisteiden virtausalkioiden kanssa, on mielekästä sanoa monistolla olevan (globaali) ``suunnistus''.

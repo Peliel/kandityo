@@ -10,20 +10,20 @@ Affiini algebrallinen käyrä kompleksitasossa on määritelty polynomin nollako
     \end{equation*}
 \end{maaritelma}
 Yleisesti $n$-ulotteinen algebrallinen hyperpinta on $n+1$-ulotteisen polynomin nollakohtajoukko. Kuvassa~\ref{kuva:algebrallinen-käyrä} havainnollistetaan tätä 2-pinnalla ja sen $xy$-tasoon jättämällä ellipsillä.
-\begin{figure*}
+\begin{figure*}[h]
     \centering
     \includegraphics[width=0.5\textwidth]{figures/algebrallinen-käyrä.pdf}
     \caption{Parabolinen pinta $f(x,y)-z=0$ ja algebrallinen käyrä $f(x,y)=0$.}
     \label{kuva:algebrallinen-käyrä}
 \end{figure*}
 \begin{maaritelma}
-    Olkoon $S\subset\K[x_1,\dots,x_n]$ joukko polynomeja. $S$:n \emph{(affiini) varisto} on
+    Olkoon $S\subset\C[x_1,\dots,x_n]$ joukko polynomeja. $S$:n \emph{(affiini) varisto} on
     \begin{align*}
-        V(S):=\{x\in\K^n:f(x)=0\text{ kaikille }f\in S\}.
+        V(S):=\{x\in\C^n:f(x)=0\text{ kaikille }f\in S\}.
     \end{align*}
-    Vastaavasti jos $X\subset\K^n$ on mikä tahansa joukko, 
+    Vastaavasti jos $X\subset\C^n$ on mikä tahansa joukko, 
     \begin{align*}
-        I(X):=\{f\in\K[x_1,\dots,x_n]:f(x)=0\text{ kaikille }x\in X\}
+        I(X):=\{f\in\C[x_1,\dots,x_n]:f(x)=0\text{ kaikille }x\in X\}
     \end{align*}
     on $X$:n \emph{ideaali}.
 \end{maaritelma}
@@ -33,45 +33,46 @@ Tästä lähtien polynomia $f$ vastaavaa käyrää voidaan merkitä vain $V(f)$.
     \begin{equation*}
         f(x,y)=\sum_{i,j=0}^{N}a_{ij}x^iy^j,\quad N\in\N,a_{ij}\in\C.
     \end{equation*}
-    Tällöin $V(f)$:n tai $f$:n aste on $\deg(V(f))=\deg(f)=\max\{i+j\}$.
+    Tällöin $V(f)$:n tai $f$:n aste on $\deg(V(f))=\deg(f)=\max_{a_{ij}\ne0}\{i+j\}$.
 \end{maaritelma}
-Varistot ja ideaalit tarjoavat tärkeän yhteyden käyrien tai pintojen geometrian ja abstraktin algebran välillä. Eräs tärkeä huomio koskee variston käyttäytymistä yhdisteiden suhteen. Olkoot $S,T\subset\K[x_1,\dots,x_n]$ kaksi kokoelmaa polynomeja. Tällöin $x\in V(S)\cup V(T)$ kuuluu molempien polynomijoukkojen piirtämään hyperpintaan täsmälleen silloin, kun $x$ on $S$:n ja $T$:n polynomien nollakohta. Toisin sanoen
-\begin{align*}
-    V(S)\cup V(T)=V(S\cap T).
-\end{align*}
-Jos $S=\{f\}$ ja $T=\{g\}$, niin ehto muuntuu muotoon
-\begin{align*}
-    V(f)\cup V(g)=V(\{f\}\cap\{g\})=V(fg),
-\end{align*}
-missä $fg$ on vain polynomien tulo. Erityisen hyödyllistä tämä voi olla polynomin pelkistymättömyyden hahmottamisessa.
+Varistot ja ideaalit tarjoavat tärkeän yhteyden käyrien tai pintojen geometrian ja abstraktin algebran välillä. Eräs tärkeä huomio koskee variston käyttäytymistä yhdisteiden suhteen ja on muotoiltu seuraavaan lemmaan.
+\begin{lemma}
+    Olkoot $S,T\subset\C[x_1,\dots,x_n]$ kaksi kokoelmaa polynomeja. Tällöin $V(S)\cup V(T)=V(ST)$, missä $ST=\{fg:f\in S,g\in T\}$.
+\end{lemma}
+\begin{proof}
+    Jos $x\in V(S)\cup V(T)$, niin $f(x)=0$ kaikille $f\in S$ tai $g(x)=0$ kaikille $g\in T$. Joka tapauksessa pätee $(fg)(x)=0$, joten $x\in V(ST)$.
+
+    Toisaalta jos $x\notin V(S)\cup V(T)$ eli $x\notin V(S)$ ja $x\notin V(T)$, pätee $(fg)(x)\neq0$, eli $x\notin V(ST)$.
+\end{proof}
+Erityisen hyödyllistä tämä voi olla polynomin pelkistymättömyyden hahmottamisessa.
 \begin{maaritelma}
-    Olkoon $f\in\K[x_1,\dots,x_n]$. Polynomi $f$ on pelkistymätön, jos kaikille $g,h\in\K[x_1,\dots,x_n]$ siten, että $f=gh$ pätee $g\in\K$ tai $h\in\K$.
+    Olkoon $f\in\C[x_1,\dots,x_n]$. Polynomi $f$ on pelkistymätön, jos kaikille $g,h\in\C[x_1,\dots,x_n]$ siten, että $f=gh$, pätee $g\in\C$ tai $h\in\C$.
 \end{maaritelma}
 Polynomi on siis pelkistymätön jos sitä ei voi kirjoittaa kahden epävakion polynomin tulona, tai jos sen varistoa ei voi kirjoittaa kahden variston yhdisteenä!
 
 Eräs myöhemmin hyödyllinen erityistapaus on $n$-pallo $\S^n$.
 \begin{align*}
-    \S^n&=\{(x_1,\dots,x_n)\in\K^n:x_1^2+\cdots+x_n^2=1\} \\
-    &=V(x_1^2+\cdots+x_n^2-1)
+    \S^n&=\{(x_1,\dots,x_{n+1})\in\R^{n+1}:x_1^2+\cdots+x_{n+1}^2=1\} \\
+    &=V(x_1^2+\cdots+x_{n+1}^2-1)
 \end{align*}
 Intuitiivisesti lienee selvää, että tapauksessa $n=0$ pallo $\S^0$ pelkistyy, mutta tapauksissa $n=1,2$ pallon ei pitäisi pelkistyä, koska ympyrää tai pallopintaa ei voi hajoittaa pienempiin osiin. Tämä on mahdollista todistaa kaikille $n>0$.
 \begin{lemma}
     \label{lemma:pallo-on-pelkistymätön}
     Olkoon $n>0$ kokonaisluku. Tällöin $n$-pallon $\S^n$ määrittelevä polynomi
     \begin{align*}
-        s_n(x)=x_1^2+\cdots+x_n^2-1
+        s_n(x)=x_1^2+\cdots+x_{n+1}^2-1
     \end{align*}
     on pelkistymätön.
 \end{lemma}
 \begin{proof}
-    Polynomin $s_n$ aste on $\deg s_n=2$. Oletetaan, että $s_n$ on pelkistyvä. Tällöin on olemassa kaksi polynomia $f,g\in\K[x_1,\dots,x_n]$ siten, että $s_n=fg$ ja $f,g$ eivät kumpikaan ole vakioita.
+    Polynomin $s_n$ aste on $\deg s_n=2$. Oletetaan, että $s_n$ on pelkistyvä. Tällöin on olemassa kaksi polynomia $f,g\in\R[x_1,\dots,x_{n+1}]$ siten, että $s_n=fg$ ja $f,g$ eivät kumpikaan ole vakioita.
 
     Tutkimalla asteita huomataan, että 
     \begin{align*}
         \deg s_n&=\deg f+\deg g \\
         2&=\deg f+\deg g.
     \end{align*}
-    Koska $\deg f,\deg g>0$ niin $\deg f=\deg g=1$. Siis $f$ ja $g$ ovat hypertasoja, muotoa $c_0+c_1x_1+\cdots+c_nx_n=0$. Tällöin
+    Koska $\deg f,\deg g>0$ niin $\deg f=\deg g=1$. Siis $f$ ja $g$ ovat hypertasoja, muotoa $c_0+c_1x_1+\cdots+c_{n+1}x_{n+1}=0$. Tällöin
     \begin{align*}
         \S^n=V(s_n)=V(f)\cup V(g)
     \end{align*}
@@ -79,32 +80,32 @@ Intuitiivisesti lienee selvää, että tapauksessa $n=0$ pallo $\S^0$ pelkistyy,
 
     Täsmällisesti tämä voidaan muotoilla normaalivektorin avulla. Litteän pinnan normaalivektori on pisteestä riippumatta saman suuntainen, kun taas kaarevan pinnan normaalivektori riippuu pisteestä. Normaali voidaan laskea gradientin avulla. Kirjoitetaan
     \begin{align*}
-        f(x_1,\dots,x_n)=a_0+\sum_{i=1}^{n}a_ix_i,\qquad
-        g(x_1,\dots,x_n)=b_0+\sum_{i=1}^{n}b_ix_i.
+        f(x_1,\dots,x_{n+1})=a_0+\sum_{i=1}^{n+1}a_ix_i,\qquad
+        g(x_1,\dots,x_{n+1})=b_0+\sum_{i=1}^{n+1}b_ix_i.
     \end{align*}
     Tällöin normaalit ovat
     \begin{align*}
-        \vec n_{s_n}&:\nabla s_n=\left[2x_1,\dots,2x_n\right]^T \\
-        \vec n_f&:\nabla f=\left[a_1,\dots,a_n\right]^T \\
-        \vec n_g&:\nabla g=\left[b_1,\dots,b_n\right]^T.
+        \vec n_{s_n}&:\nabla s_n=\left[2x_1,\dots,2x_{n+1}\right]^T \\
+        \vec n_f&:\nabla f=\left[a_1,\dots,a_{n+1}\right]^T \\
+        \vec n_g&:\nabla g=\left[b_1,\dots,b_{n+1}\right]^T.
     \end{align*}
-    ja selvästi on olemassa $(x_1,\dots,x_n)\in\K^n$ siten, että 
+    ja selvästi on olemassa $(x_1,\dots,x_{n+1})\in\R^{n+1}$ siten, että 
     \begin{align*}
-        \vec n_{s_n}(x_1,\dots,x_n)&\ne\vec f(x_1,\dots,x_n),\quad\text{ja} \\
-        \vec n_{s_n}(x_1,\dots,x_n)&\ne\vec g(x_1,\dots,x_n).
+        \vec n_{s_n}(x_1,\dots,x_{n+1})&\ne\vec f(x_1,\dots,x_{n+1}),\quad\text{ja} \\
+        \vec n_{s_n}(x_1,\dots,x_{n+1})&\ne\vec g(x_1,\dots,x_{n+1}).
     \end{align*}
     Siispä $s_n=fg$ on ristiriita, joten $s_n$ on pelkistymätön.
 \end{proof}
 
 
 \subsection{Singulariteetit ja säännöllisyys}
-Käyrän $V(f)$ paikallinen muoto pisteessä $p=(a,b)\in V(f)$ määrittyy $f$:n osittaisderivaattojen avulla. 
+Keskitytään tästedes polynomeihin $f\in\C[x,y]$. Käyrän $V(f)$ paikallinen muoto pisteessä $p=(a,b)\in V(f)$ määrittyy $f$:n osittaisderivaattojen avulla.
 \begin{maaritelma}
     Käyrän $V(f)$ piste $p=(a,b)\in V(f)$ on \emph{singulaarinen}, jos $f$:n osittaisderivaatat häviävät pisteessä $p$:
     \begin{equation*}
         \frac{\partial f}{\partial x}(a,b) = 0 \quad \text{ja} \quad \frac{\partial f}{\partial y}(a,b) = 0.
     \end{equation*}
-    Tällöin voidaan myös sanoa, että käyrä on \emph{singulaarinen}.
+    Jos käyrällä ei ole ensimmäistäkään singulaarista pistettä, voidaan käyrää kutsua epäsingulaariseksi.
 \end{maaritelma}
 \begin{figure*}[ht]
     \centering
@@ -113,15 +114,15 @@ Käyrän $V(f)$ paikallinen muoto pisteessä $p=(a,b)\in V(f)$ määrittyy $f$:n
     \label{kuva:käyriä-ja-singulariteetteja}
 \end{figure*}
 \begin{maaritelma}
-    Jos vähintään yksi osittaisderivaatoista ei ole nolla $p$:ssä, niin piste on \emph{epäsingulaarinen}. Jos kaikki käyrän pisteet ovat säännöllisiä, niin käyrä on \emph{epäsingulaarinen}.
+    Jos vähintään yksi polynomin $f\in\C[x_1,\dots,x_n]$ osittaisderivaatoista ei ole nolla $p$:ssä, niin piste on \emph{epäsingulaarinen}. Jos kaikki käyrän pisteet ovat säännöllisiä, niin käyrä on \emph{epäsingulaarinen}.
 \end{maaritelma}
-Säännöllisessä pisteessä implisiittifunktiolause takaa, että käyrä näyttää paikallisesti (kompleksimielessä, $\dim_\C$) 1-ulotteiselta monistolta\footnote{Algebrallisessa geometriassa sanotaan \emph{varisto}, joka tiiviyden vuoksi jätetään määrittelemättä.}, ja on mahdollista määritellä yksikäsitteinen tangenttisuora. Kuvassa~\ref{kuva:käyriä-ja-singulariteetteja} on havainnollistettu singulaarisuutta. Singulaarinen käyrä voi leikata itseään tai muodostaa kärjen. Koska polynomit ovat kaikissa pisteissään derivoituvia, on singulaarisen käyrän kokonaisderivaatan oltavat huonosti käyttäytyvässä pisteessä nolla.
+Säännöllisessä pisteessä implisiittifunktiolause takaa, että käyrä näyttää paikallisesti (kompleksimielessä, $\dim_\C$) 1-ulotteiselta varistolta, ja on mahdollista määritellä yksikäsitteinen tangenttisuora. Kuvassa~\ref{kuva:käyriä-ja-singulariteetteja} on havainnollistettu singulaarisuutta. Singulaarinen käyrä voi leikata itseään tai muodostaa kärjen. Koska polynomit ovat kaikissa pisteissään derivoituvia, on singulaarisen käyrän kokonaisderivaatan oltavat huonosti käyttäytyvässä pisteessä nolla.
 
 \subsection{Projektiivinen avaruus}
 \label{kpl:projektiivinen-avaruus}
-Avaruudella $\K^n$ on geometrinen rajoitus: kaksi erillistä suoraa leikkaavat yleensä yhdessä pisteessä, paitsi jos ne ovat yhdensuuntaisia. Käsitteiden yhtenäistämiseksi käyttöön otetaan projektiivinen avaruus, joka lisää tavalliseen vektoriavaruuteen $\K^n$ matemaattisesti hyvin määritellyn ``horisontin''.
+Avaruudella $\C^n$ on geometrinen rajoitus: kaksi erillistä suoraa leikkaavat yleensä yhdessä pisteessä, paitsi jos ne ovat yhdensuuntaisia. Käsitteiden yhtenäistämiseksi käyttöön otetaan projektiivinen avaruus, joka lisää tavalliseen vektoriavaruuteen $\C^n$ matemaattisesti hyvin määritellyn ``horisontin''.
 
-$\K$-rakenteinen $n$-ulotteinen projektiivinen avaruus $\P^n(\K)$ tai $\K\P^n$ määritellään joukoksi, joka koostuu avaruuden $\K^{n+1}$ vektorisäteistä (eli suorien ekvivalenssiluokista), jotka kulkevat origon kautta.
+Yleisesti $\K$-rakenteinen ($\K$ on kunta)$n$-ulotteinen projektiivinen avaruus $\P^n(\K)$ tai $\K\P^n$ määritellään joukoksi, joka koostuu avaruuden $\K^{n+1}$ vektorisäteistä (eli suorien ekvivalenssiluokista), jotka kulkevat origon kautta. Työn viitekehyksessä $\K=\C$.
 \begin{maaritelma}
     Olkoon $(Z_0,\dots,Z_n) \in \K^{n+1}\setminus\{0\}$. Määritellään ekvivalenssirelaatio $\sim$ seuraavasti:
     \begin{equation*}

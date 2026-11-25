@@ -2,34 +2,6 @@
 Tässä osiossa rakennetaan edellisten avulla ensin RPI-kaaviot ja sitten päätulos. Polynomin $f:\C^2\to\C$ käyrälle $V(f)$ voidaan määrittää äärettömyyslinkki $S^3\cap V(f)$, missä $S^3=\partial N(\P^1)$. Äärettömyyslinkillä on samat ominaisuudet kuin linkeillä $\S^3\cap V(f)$. RPI-pujoskaaviot ovat pujoskaavioita, jotka toteuttavat RPI-ehdot. Tässä osiossa todistetaan päätulos, jonka mukaan käyrillä, äärettömyyslinkeillä ja RPI-pujoskaavioilla on kiinteä yhteys.
 
 
-\subsection{Säännölliset ja kiitettävät käyrät}
-Mielenkiintoisten polynomeja ja solmuja yhdistelevien tuloksien saavuttamiseksi on luonnollisestikin hyödyllistä rajoittaa tarkasteltavia polynomeja. Olkoon $f:\C^2\to\C$ polynomi.
-\begin{maaritelma}[Säännöllinen kuitu]
-    Kuitu $f^{-1}(c)$ on \emph{säännöllinen}, jos jollekin pisteen $c\in\C$ avoimelle ympäristölle $U$ kuvaus
-    \begin{equation*}
-        f\vert_{f^{-1}[U]}:f^{-1}[U]\to U
-    \end{equation*}
-    on paikallisesti triviaali $C^\infty$-kuidutus, eli kuidutukseen liittyvät topologiset avaruudet ovat sileitä monistoja ja kuvaukset sileitä.
-\end{maaritelma}
-\begin{maaritelma}[Säännöllisyys äärettömyydessä]
-    Kuitu $f^{-1}(c)$ on \emph{säännöllinen äärettömyydessä}, jos on pisteen $c\in\C$ avoin ympäristö $U$ ja jokin kompakti joukko $K\subset\C^2$ siten, että $f\vert_{f^{-1}[U]\setminus K}$ on paikallisesti triviaali kuidutus.
-\end{maaritelma}
-Intuitiivisesti ajatellen säännöllinen kuitu on kuitu, jonka lähiympäristössä muut kuidut näyttävät samanlaisilta.
-\begin{esimerkki}
-    Olkoon $\S^3$ 3-pallo kuidutuksella $\pi_{k_1,k_2}:\S^3\to\S^2$. Oletetaan tavallinen stereografinen projektio $\S^2=\P^1$. Tällöin erityiskuidut vastaavat kuituja $\pi_{k_1,k_2}^{-1}(0)$ ja $\pi_{k_1,k_2}^{-1}(\infty)$ ja ne ovat erityisiä, jos niiden kertoimet ovat epätriviaaleja: $k_1\ne1,k_2\ne1$. Peruskuidut ovat puolestaan säännöllisiä.
-\end{esimerkki}
-Polynomilla $f$ on vain äärellinen määrä äärettömyydessä epäsäännöllisiä kuituja johtuen siitä, että polynomi voi hajaantua äärettömyyteen asymptoottisesti vain äärellisen monella tavalla. Toisaalta säännölliset kuidut ovat aina isotooppisia keskenään ja määrittelevät siten saman linkin.
-\begin{maaritelma}[Säännöllinen äärettömyyslinkki]
-    Polynomin $f$ äärettömyydessä säännöllisen kuidun linkki on $\linkki(f,\infty)$ ja sitä kutsutaan \emph{säännölliseksi äärettömyyslinkiksi}.
-\end{maaritelma}
-\begin{maaritelma}[Kiitettävät polynomit]
-    Jos kaikki $f$:n kuidut ovat säännöllisiä äärettömyydessä, $f$ on \emph{kiitettävä}.
-\end{maaritelma}
-\begin{maaritelma}[Säännöllinen käyrä]
-    Polynomia $f$ vastaava algebrallinen käyrä $V(f)=f^{-1}(0)$ on säännöllinen, jos se on säännöllinen kuitu.
-\end{maaritelma}
-
-
 \subsection{Algebrallisen käyrän pujoskaavio}
 Määritellään ensin juurretut kaaviot. Usein hyödyttää käsitellä juurrettuja pujoskaavioita, joilla on jokin juurisilmu. Tässä työssä käsitellyn teorian kontekstissa ei ole matemaattisesti oikeaa tapaa määrittää, minkä silmuista pitäisi olla kaavion juuri. Juuren valinta on siis epämatemaattinen ja perustuu johonkin intuitivistiseen syyhyn (joka yleensä on kontekstista selvä).
 \begin{maaritelma}
@@ -56,10 +28,8 @@ Rajoittamalla tutkimus sopivan hyvin käyttäytyviin kaavioihin löytyy yksinker
 \end{maaritelma}
 RPI-pujoskaavion $\Omega$ jokaiseen silmuun ja lehteen, joilla ei ole omaa komponenttia, voidaan liittää virtuaalikomponentti.
 \begin{maaritelma}[Virtuaalikomponentti]
+    \label{maar:virtuaalikomponentti}
     Puretaan RPI-pujoskaavio $\Omega$ osiin ja konstruoidaan se epätriviaaleista epäsolmuista yksinkertaisilla pujosoperaatioilla. Liitetään jokaisessa operaatiossa operoitavaan silmuun $v$ epäsolmu $\solmu_v$, jota ei myöhemmin missään vaiheessa operoida. Tällöin $\solmu_v$ on \emph{virtuaalikomponentti} silmulle $v$ ja $\ell_v=\ell(S_v,\linkki(\Omega))$ on sen linkkiluku pujoslinkin kanssa.
-\end{maaritelma}
-\begin{maaritelma}[Säännöllinen RPI-pujoskaavio]
-    RPI-pujoskaavio $\Omega$ on \emph{säännöllinen}, jos $l_v>0$ kaikillevirtuaalikomponenteille.
 \end{maaritelma}
 Algebrallisten käyrien kannalta kiinnostavaa on ymmärtää, miten käyrä käyttäytyy äärettömyydessä. On mahdollista määritellä mielekkäällä tavalla käyrän linkki äärettömyydessä, käyttäen samoja ideoita kuin määritellessä käyrän linkkiä sen singulariteetissa.
 \begin{maaritelma}
@@ -68,7 +38,7 @@ Algebrallisten käyrien kannalta kiinnostavaa on ymmärtää, miten käyrä käy
 Nyt voidaan viimein antaa päätulos. Tuloksen todistus on jaettu kahteen osaan $(i)$ ja $(ii)$.
 \par\vspace{\topsep}
 \noindent
-\textbf{Lause \ref{lause:päätulos}.} \emph{(i) Pelkistetty algebrallinen käyrä $V\subset\C^2$ jollakin upotuksella $\C^2\subset\P^2$ määrittää RPI-pujoskaavion $\Omega$ $V$:n äärettömyyslinkille. Äärettömyyspisteiden lukumäärälle pätee $n_\infty(V)=n$, missä $n$ on kaavion juurisilmun valenssi. Lisäksi $\deg(V)=\ell_\text{juuri}$, jossa $\ell_\text{juuri}$ on juuren (virtuaalisen) komponentin linkkiluku äärettömyyslinkin kanssa. \sout{Jos $V$ on säännöllinen käyrä, $\Omega$ on säännöllinen pujoskaavio.}}
+\textbf{Lause \ref{lause:päätulos}.} \emph{(i) Pelkistetty algebrallinen käyrä $V\subset\C^2$ jollakin upotuksella $\C^2\subset\P^2$ määrittää RPI-pujoskaavion $\Omega$ $V$:n äärettömyyslinkille. Äärettömyyspisteiden lukumäärälle pätee $n_\infty(V)=n$, missä $n$ on kaavion juurisilmun valenssi. Lisäksi $\deg(V)=\ell_\text{juuri}$, jossa $\ell_\text{juuri}$ on juuren (virtuaalisen) komponentin linkkiluku äärettömyyslinkin kanssa.}
 
 \emph{(ii) Linkki on jonkin äärettömyyslinkin osalinkki jos ja vain jos sillä on RPI-pujoskaavio.}
 \begin{proof}[Lauseen \ref{lause:päätulos}(i) todistus]
@@ -202,36 +172,136 @@ Nyt voidaan viimein antaa päätulos. Tuloksen todistus on jaettu kahteen osaan 
 \end{proof}
 
 
+\subsection{Säännöllisyydestä}
+Säännöllisyysehtojen tarkastelemiseksi määritellään säännöllinen äärettömyyslinkki, säännöllinen käyrä ja kiitettävä käyrä.
+\begin{maaritelma}[Säännöllinen kuitu]
+    Kuitu $f^{-1}(c)$ on \emph{säännöllinen}, jos jollekin pisteen $c\in\C$ avoimelle ympäristölle $U$ kuvaus
+    \begin{equation*}
+        f\vert_{f^{-1}[U]}:f^{-1}[U]\to U
+    \end{equation*}
+    on paikallisesti triviaali $C^\infty$-kuidutus, eli kuidutukseen liittyvät topologiset avaruudet ovat sileitä monistoja ja kuvaukset sileitä.
+\end{maaritelma}
+\begin{maaritelma}[Säännöllisyys äärettömyydessä]
+    Kuitu $f^{-1}(c)$ on \emph{säännöllinen äärettömyydessä}, jos on pisteen $c\in\C$ avoin ympäristö $U$ ja jokin kompakti joukko $K\subset\C^2$ siten, että $f\vert_{f^{-1}[U]\setminus K}$ on paikallisesti triviaali kuidutus.
+\end{maaritelma}
+Intuitiivisesti ajatellen säännöllinen kuitu on kuitu, jonka lähiympäristössä muut kuidut näyttävät samanlaisilta.
+\begin{esimerkki}
+    Olkoon $\S^3$ 3-pallo kuidutuksella $\pi_{k_1,k_2}:\S^3\to\S^2$. Oletetaan tavallinen stereografinen projektio $\S^2=\P^1$. Tällöin erityiskuidut vastaavat kuituja $\pi_{k_1,k_2}^{-1}(0)$ ja $\pi_{k_1,k_2}^{-1}(\infty)$ ja ne ovat erityisiä, jos niiden kertoimet ovat epätriviaaleja: $k_1\ne1,k_2\ne1$. Peruskuidut ovat puolestaan säännöllisiä.
+\end{esimerkki}
+Polynomilla $f$ on vain äärellinen määrä äärettömyydessä epäsäännöllisiä kuituja johtuen siitä, että polynomi voi hajaantua äärettömyyteen asymptoottisesti vain äärellisen monella tavalla. Toisaalta säännölliset kuidut ovat aina isotooppisia keskenään ja määrittelevät siten saman linkin.
+\begin{maaritelma}[Säännöllinen äärettömyyslinkki]
+    Polynomin $f$ äärettömyydessä säännöllisen kuidun linkki on $\linkki(f,\infty)$ ja sitä kutsutaan \emph{säännölliseksi äärettömyyslinkiksi}.
+\end{maaritelma}
+\begin{maaritelma}[Kiitettävät polynomit ja linkit]
+    Jos kaikki $f$:n kuidut ovat säännöllisiä äärettömyydessä, $f$ on \emph{kiitettävä}. Tällöin vastaava linkki on myös \emph{kiitettävä}.
+\end{maaritelma}
+\begin{maaritelma}[Säännöllinen käyrä]
+    Polynomia $f$ vastaava algebrallinen käyrä $V(f)=f^{-1}(0)$ on säännöllinen, jos se on säännöllinen kuitu.
+\end{maaritelma}
+\begin{maaritelma}[Säännöllinen RPI-pujoskaavio]
+    RPI-pujoskaavio $\Omega$ on \emph{säännöllinen}, jos $l_v>0$ kaikille virtuaalikomponenteille.
+\end{maaritelma}
+\par\vspace{\topsep}
+\noindent
+\textbf{Lause \ref{lause:säännöllisyysehto}.} \emph{
+(i) Jos $V$ on säännöllinen käyrä, $\Omega$ on säännöllinen pujoskaavio.}
+
+\emph{(ii) Jos linkillä on pujoskaavio, se on säännöllisen äärettömyyslinkin, jota vastaava käyrä on kiitettävä, osalinkki.}
+\begin{proof}[Todistuksen ideat]
+    Osoitetaan ensin kohta (i). Olkoon $f$ polynomi, $V(f)$ sitä vastaava algebrallinen käyrä, $\linkki$ äärettömyyslinkki ja $\Omega$ linkin pujoskaavio. Tavoitteena on osoittaa, että $l_v>0$ kaikille virtuaalikomponenteille. Neumann tekee tämän deformoimalla algebrallista käyrää $C=V(f)$ käyräksi $\bar C$ siten, ettei $\bar C$:llä ole yhtäkään singulariteettia, mutta $C$:n singulariteeteissa $\bar C$ on silti äärimmäisen kaukana origosta. Käyrän $\bar C$ Eulerin karakteristika on
+    \begin{equation*}
+        \chi(\bar C)=\sum_{i=0}^{n}\chi(F_i),
+    \end{equation*}
+    missä $F_0$ on annetun linkin $\linkki$ Seifert-pinta\footnote{Seifert-pinta on pinta, jonka reuna on kyseinen käyrä, siis ikään kuin käyrään kiinnittynyt saippuakalvo.} ja $F_i$ määritellään seuraavanlaisesti. Olkoon $y_i$ käyrän $C$ singulariteetti ja $\linkki_i=C\cap\S_i^3$ singulariteetin linkki. Tällöin $F_i=\bar C\cap\S_i^3$. Koska $\bar C$ oli deformoitu siten, että se saa singulariteeteissa äärellisiä mutta hyvin suuria arvoja, voidaan sanoa, että $F_i=\linkki_i$. Koska $F_0$ on linkin $\linkki$ Seifert-pinta, voidaan lauseen \citep[lause 11.1]{EN1985} nojalla kirjoittaa
+    \begin{equation*}
+        \chi(F_0)=(2-n)P+\sum_{i=1}^{n}\sum_{v\in\Gamma_I^\circ}(2-\delta_v)|l_v|,
+    \end{equation*}
+    jossa $\Gamma_i^\circ$ on linkin $\linkki_i$ pujoskaavion silmujen, jotka eivät ole nuolia, joukko, $\delta_v$ on silmun $v$ valenssiluku ja $l_v$ kuten määritelmässä~\ref{maar:virtuaalikomponentti}. Määritellään
+    \begin{equation*}
+        \chi_0=(2-n)P+\sum_{i=1}^{n}\sum_{v\in\Gamma_I^\circ}(2-\delta_v)l_v,
+    \end{equation*}
+    jossa termiltä $l_v$ on poistettu itseisarvomerkit. Neumann osoittaa, että $\chi(F_0)=\chi_0$, mikä implikoi $|l_v|=l_v$ eli $l_v>0$.
+
+    Käsitellään seuraavaksi kohta (ii). Ideana on tässä valita riittävän suuri $N\in\N$ ja tehdä polynomille $f(x,y)$ koordinaatinvaihdos $(x,y)\mapsto(x,y+x^N)$. Koordinaatinvaihdos on automorfismi, joten se ei oleellisesti muuta polynomin ominaisuuksia ja käyrän alkuperäinen topologinen ekvivalenssiluokka voidaan yhä jäljittää. Koska $N$ on suuri, on homogenisoidulla polynomilla $F(X,Y,Z)$ koordinaatinvaihdoksen jälkeen vain yksi äärettömyyspiste $[0:1:0]$... en ihan tajua mitä Neumann tekee sivulla 465?? Mihin hänen todistuksensa perustuu ja miksi se toimii?
+\end{proof}
+
 \subsection{Esimerkki käyrän luokittelusta}
-Olin suunnitellut tähän esimerkkiä. Poimin polynomin hatusta. Jos on jotain ehdotuksia, otan mielelläni vastaan.
-
-Olkoon $f(x,y)=x^3y^2+x^2y+y$. Projektiivinen polynomi $F$ puolestaan on
+Olkoon $f(x,y)=x^m-y^n$, $\syt(m,n)=1$, ja oletetaan yleisyydestä tinkimättä, että $m\geq n$ (vastakkainen tapaus on symmetrinen). Tällöin $f$:n projektivisaatio on
 \begin{equation*}
-    F(X,Y,Z)=X^3Y^2+X^2YZ^2+YZ^4.
+    F(X,Y,Z)=X^m-Y^nZ^{m-n}.
 \end{equation*}
-$F$ leikkaa $\P^1$:n pisteissä $F(X,Y,0)=X^3Y^2=0$, jotka ovat $[1:0:0]$ ja $[0:1:0]$. Osittaisderivaatat ovat
+$F$ leikkaa $\P^1$:n, kun $F(X,Y,0)=X^m=0$, eli pisteessä $[0:1:0]$. Osittaisderivaatat tässä ovat
 \begin{align*}
-    \partial_XF(X,Y,Z)&=3X^2+2XYZ^2 \\
-    \partial_YF(X,Y,Z)&=2X^3Y+X^2Z^2+Z^4 \\
-    \partial_ZF(X,Y,Z)&=2X^2YZ+4YZ^3
+    \partial_XF(X,Y,Z)&=mX^{m-1} \\
+    \partial_YF(X,Y,Z)&=-nY^{n-1}Z^{m-n} \\
+    \partial_ZF(X,Y,Z)&=-(m-n)Y^nZ^{m-n-1}
 \end{align*}
-Evaluoituna äärettömyyspisteissä ne ovat
-\begin{table}[htbp]
-    \centering
-    \begin{tabular}{c|c|c}
-        & $[1:0:0]$ & $[0:1:0]$ \\
-        \hline
-        $\partial_XF$ & 1 & 0 \\
-        $\partial_YF$ & 0 & 0 \\
-        $\partial_ZF$ & 0 & 0 \\
-    \end{tabular}
-\end{table}
-Pisteessä $[0:1:0]$ osittaisderivaatat häviävät kokonaan. Selvitetään polynomin Puiseux-laajennukset pisteen ympäristössä. Asetetaan $Y=1$ ja $u=X,v=Z$, jolloin saadaan polynomi
-\begin{equation*}
-    g(u,v)=F(u,1,v)=u^3+u^2v^2+v^4
-\end{equation*}
-$(u,v)$-koordinaatistossa, jonka origo vastaa pistettä $[0:1:0]$. Polynomin ainoa Puiseux-laajennus (ainoa haara) on
-\begin{equation*}
-    v=u^
-\end{equation*}
+Evaluoituna äärettömyyspisteessä ne ovat
+\[
+\begin{array}{c|c}
+    & [0:1:0] \\
+    \hline
+    \partial_X F & 0 \\
+    \partial_Y F & 0 \\
+    \partial_Z F & 0
+\end{array}.
+\]
+Tarkastellaan pistettä $[0:1:0]$ valitsemalla koordinaattikartalle $U=\P^2\setminus[X:0:Z]$ paikalliset koordinaatit $u=X/Y$ ja $v=Z/Y$. Sijoitetaan $F$:ään $X=uY$ ja $Z=vY$, jolloin saadaan Puiseux-haarat
+\begin{align*}
+    F(uY,Y,vY)&=0 \\
+    u^mY^m-Y^nv^{m-n}Y^{m-n}&=0 \qquad\|:Y^m\\
+    u^m-v^{m-n}&=0.
+\end{align*}
+Suurimmalle yhteiselle tekijälle pätee yleisesti $\syt(a,b)=\syt(a,b-ca)$, joten $\syt(m,m-n)=1$. Tällöin paikallinen yhtälö muuntuu muotoon
+\begin{align*}
+    v_j=\zeta_ju^{m/(m-n)},\quad\zeta_j^{m-n}=1,
+\end{align*}
+mitkä esittävät haarojen $j=0,\dots,m-n-1$ yhtälöitä. Olkoon $\linkki_\infty=\overline{V(f)}\cap S_\varepsilon^3$ äärettömyyslinkki paikallisten koordinaattien $(u,v)$ suhteen ja 
+\begin{align*}
+    S_\varepsilon^3=\{(u,v)\in\C^2:|u|^2+|v|^2=\varepsilon^2\}.
+\end{align*}
+Parametrisoidaan $u=t^{m-n}$, $v=t^m$. Kun $t=re^{i\theta}$, nämä voidaan kirjoittaa myös muotoon
+\begin{align*}
+    \begin{cases}
+        u=r^{m-n}e^{i(m-n)\theta} \\
+        v=r^me^{im\theta}
+    \end{cases}.
+\end{align*}
+Linkin pisteet toteuttavat ehdon
+\begin{align*}
+    |t|^{2(m-n)}+|t|^{2m}=\varepsilon^2.
+\end{align*}
+Kun $\theta$ kulkee välin $[0,2\pi]$ yli, koordinaatti $u$ kulkee ympäri $m-n$ kertaa ja $v$ kulkee $m$ kertaa. Tämä vastaa $(m-n,m)$-torussolmua tai yhtäpitävästi $(m,m-n)$-torussolmua. Jos olisi pätenyt $\syt(m,n)=d$, $d\ne1$, niin olisi saatu $(m',m'-n')$-torussolmu,
+\begin{align*}
+    m'=\frac{m}{d},\quad n'=\frac{n}{d},
+\end{align*}
+jolla olisi ollut moninkerta $d$. Polynomin äärettömyyslinkille voitaisiin piirtää pujoskaavio
+\begin{center}
+    \begin{tikzpicture}
+        \node[empty node] (A) at (0,0) {};
+        \node[empty node] (p) at (0,1) {};
+        \node[empty node] (q) at (0,-1) {};
 
+        \draw[->] (A) -- ++(0:1cm);
+
+        \draw (A) -- node[edge value, near start] {$m$}
+                        node[edge value, near end] {} (p);
+        \draw (A) -- node[edge value, near start, swap] {$m-n$}
+                        node[edge value, near end] {} (q);
+
+        \node[placeholder] (tai) at (2,0) {tai};
+        \node[empty node] (A2) at (4,0) {};
+        \node[empty node] (p2) at (4,1) {};
+        \node[empty node] (q2) at (4,-1) {};
+
+        \draw[->] (A2) --node[midway, right=10pt] {$(d)$} ++(0:1cm);
+
+        \draw (A2) -- node[edge value, near start] {$m'$}
+                        node[edge value, near end] {} (p2);
+        \draw (A2) -- node[edge value, near start, swap] {$m'-n'$}
+                        node[edge value, near end] {} (q2);
+    \end{tikzpicture}
+\end{center}
+jossa $(d)$ ilmaisee komponentin moninkertaa $d$. 
+
+Haluaisin soveltaa päätulosta toiseen suuntaan ja saada iteroidun torussolmun. Satutko tietämään millä polynomilla kaavio on iteroitu torussolmu? Kokeilin paria ja kävi huono tuuri.

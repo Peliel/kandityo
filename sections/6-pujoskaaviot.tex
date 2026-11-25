@@ -1,6 +1,6 @@
 \section{Pujoskaavio}
 \label{kpl:pujoskaavio}
-Solmuja voi pujoa peräkkäin useita ja monimutkaisilla tavoilla, jolloin solmujen piirtäminen käy nopeasti hyvin vaikeaksi. Monimutkaisten linkkien kuvaamiseen hyödyllinen työkalu ovat pujoskaaviot, jotka ovat tietynlaisia verkkoja. Verkko on matemaattinen olio, joka koostuu silmuista ja niitä yhdistävistä kaarista. Pujoskaavioissa kaariin liitetään kokonaislukukertoimet, jotka kertovat tietoa solmusta.
+Solmuja voi pujoa peräkkäin useita ja monimutkaisilla tavoilla, jolloin solmujen piirtäminen käy nopeasti hyvin vaikeaksi. Monimutkaisten linkkien kuvaamiseen hyödyllinen työkalu ovat pujoskaaviot, jotka ovat tietynlaisia verkkoja. Verkko on pari $V=(S,K)$, missä $S$ on silmujen joukko ja $K$ on joukko kaaria, eli järjestämättömiä pareja $\{s_1,s_2\}$, missä $s_1,s_2\in S$. Pujoskaaviossa jokaiseen kaareen yhdistetään jokin kokonaislukupainot, jotka kertovat tietoa solmusta.
 
 Pujoskaavioihin liittyy monta hankalaa ideaa, koska monimutkaisten linkkien esittäminen yksinkertaisesti, mutta yksiselitteisesti, on hyvin vaikeaa. Sen takia tässä kappaleessa pujoskaavioiden rakentamisessa joustetaan matemaattisesta formalismista ja lukijaa kuljetetaan eteenpäin intuitivistisesti.
 
@@ -24,7 +24,7 @@ Määritellään pujoskaavio konstruktion kautta, jonka jälkeen annetaan yksink
         \caption{Kaksi torussolmua eri tavoin esitettyinä.}
         \label{kuva:torussolmuja-eri-tavoin}
     \end{figure*}
-    Pujoskaaviossa on kolmenlaisia komponentteja, jotka on piirretty alle.
+    Pujoskaavion verkkoesitys koostuu kolmenlaisista symboleista , jotka on piirretty alle.
     \begin{center}
         \begin{tikzpicture}
             % --- CRÉATION DES NŒUDS ---
@@ -55,7 +55,7 @@ Määritellään pujoskaavio konstruktion kautta, jonka jälkeen annetaan yksink
 
         \end{tikzpicture}
     \end{center}
-    Tässä $\alpha,\beta$ ovat joitain kokonaislukuja. Merkitään komponentteja tekstin seassa $\bullet,\circ,\rightarrow$. Joissakin tilanteissa on hyödyllistä \emph{juurtaa} kaavio, eli valita mielivaltaisesti jokin silmuista kaavion juureksi. Juurta merkitään $\bullet$. Juurtamaton kaavio sisältää vain perussilmuja $\circ$ ja nuolia $\rightarrow$.
+    Tässä $\alpha,\beta$ ovat joitain kokonaislukuja. Merkitään symboleita tekstin seassa $\bullet,\circ,\rightarrow$. Pujoskaavion silmuja esitetään symbolilla $\circ$ ja joissakin tilanteissa on hyödyllistä \emph{juurtaa} kaavio, eli valita mielivaltaisesti jokin silmuista kaavion juureksi merkitsemällä sitä symbolilla $\bullet$. Silmuja yhdistetään kaarilla ``$-$'' ja lisäksi silmuun voidaan liittää kolmas symboli $\rightarrow$.
 
     Palloa $\circ$ (tai $\bullet$) käytetään kuvaamaan avaruutta, jossa linkki elää. Jos $\linkki=(\Sigma,\solmu_1)$, niin $\circ$ on $\Sigma$. Tässä työssä $\Sigma$ on aina $\S^3$. Lauseen~\ref{lause:s3-kuidutus} nojalla $\S^3$ voidaan kuiduttaa jollakin epätriviaalilla tavalla. Tämän vuoksi on tarpeellista esittää pallon $\circ$ yhteydessä myös tietoa kuidutuksesta. Jos $k_1,k_2$ ovat kuidutuksen määräävät kokonaisluvut, ts. erityiskuitujen moninkerrat, ilmaistaan tämä pujoskaaviolla
     \begin{center}
@@ -108,9 +108,7 @@ Määritellään pujoskaavio konstruktion kautta, jonka jälkeen annetaan yksink
 \begin{maaritelma}[Pujoskaavio]
     Kutsutaan konstruktiossa~\ref{konstruktio:pujoskaavio} esiteltyjä puuverkkoja \emph{pujoskaavioiksi} ja puuverkkojen erilaisia komponentteja \emph{lehdiksi}, \emph{silmuiksi}, \emph{nuoliksi}, \emph{kaariksi} ja \emph{juuriksi} siten kuin konstruktiossa on kyseisiä sanoja konstruktiossa käytetty.
 
-    Olkoon $\linkki=(\S^3,\solmu_1\cup\cdots\solmu_n)$ linkki. Merkitään linkin pujoskaaviota $\Gamma(\linkki)=\Gamma(m)=\Gamma(m_1,\dots,m_n)$, jossa $m_i$ on solmun $\S_i$ kertaluku. Kertaluvun $m_i$ positiivisuus tai negatiivisuus kertoo solmun suunnistuksen.
-
-    Vastaavasti jos $\Gamma$ on pujoskaavio, olkoon $\linkki(\Gamma)$ kaaviota vastaava linkki.
+    Olkoon $\linkki=(\S^3,\solmu_1\cup\cdots\solmu_n)$ linkki. Merkitään linkin pujoskaaviota $\Gamma(\linkki)$. Vastaavasti jos $\Gamma$ on pujoskaavio, olkoon $\linkki(\Gamma)$ kaaviota vastaava linkki.
 \end{maaritelma}
 Kaikilla linkeillä ei välttämättä ole pujoskaaviota, sillä pujoskaavio jo konstruktionsa puolesta olettaa linkiltä paljon. \emph{Pujoslinkillä} tarkoitetaan linkkiä, jolle on mahdollista määrittää pujoskaavio.
 \begin{lemma}
@@ -286,13 +284,7 @@ Lauseen~\ref{lause:s3-kuidutus} topologisessa todistuksessa tehtiin liimausopera
         \end{tikzpicture}
     \end{center}
 \end{esimerkki}
-Työn tavoitteena on määritellä yhteys algebrallisten käyrien ja solmujen välille. Polynomin nollakohdalla voi olla jokin moninkerta, ja on myöhempien tulosten kannalta määritellä solmun silmuille moninkerta.
-\begin{maaritelma}
-    Määritelmä: solmun moninkerta
-\end{maaritelma}
-\begin{asetus}
-    Jatkossa \emph{moninkerralla} tai \emph{kertaluvulla} viitataan solmun tai silmun moninkertaan. Erityiskuidun moninkerta tai kertaluku täsmennetään erikseen erityiskuidun ominaisuudeksi.
-\end{asetus}
+
 
 \subsection{Pujoskaavioiden ominaisuuksia}
 Tässä kappaleessa käsitellään muodollisesti pujoskaavioiden ominaisuuksia ja todistetaan joitakin hyödyllisiä tuloksia. Pujoskaavioita määritellessä huomattiin esimerkiksi, että
@@ -308,6 +300,12 @@ Tässä kappaleessa käsitellään muodollisesti pujoskaavioiden ominaisuuksia j
 mikä osoittaa, että yhdellä solmulla voi olla erilaisia pujoskaavioita. Tämä herättää kysymyksen mahdollisesta minimaalisesta pujoskaaviosta, tai vähintään siitä, millä tavoin pujoskaaviota voi muokata ilman, että sen esittämä solmu muuttuu. 
 
 Edelliskappaleessa ei pujoskaaviota määriteltäessä otettu kantaa avaruuden tai solmujen suunnistukseen. Seuraava lause osoittaa, että pujoskaavioille mahdollisten manipulointioperaatioiden ansiosta avaruuden suunnistuksen voi aina olettaa positiiviseksi. Merkitään avaruuden suunnistusta $\delta,\varepsilon=\pm1$ kirjoittamalla $\varepsilon$ tai $\delta$ avaruutta vastaavan pallon $\circ$ sisään.
+
+Esitellään vielä hieman lisää pujoskaavioihin liittyvää notaatiota pujoskaavioiden manipulointioperaatiota koskevaa lausetta~\ref{lause:pujoskaaviopläjäys} varten.
+\begin{maaritelma}
+    Merkitään linkin $\linkki=(\S^3,\solmu_1\cup\cdots\cup\solmu_n)$ pujoskaaviota $\Gamma(\linkki)=\Gamma(\underline{m})$, missä $\underline{m}=(m_1,\dots,m_n)$ on kokonaislukuvektori. Kokonaisluku $m_i$ esittää solmun $\solmu_i$ virtuaalista (ei konkreettista) moninkertaa.
+\end{maaritelma}
+Solmun moninkerta toimii samoin kuin polynomin nollakohdan moninkerta; kyseessä on virtuaalinen ominaisuus, joka ei muuta itse solmun rakennetta. Positiivisella tai negatiivisella moninkerralla voidaan ilmaista solmun positiivinen tai negatiivinen suunnistus.
 \begin{lause}[\citep{EN1985}, lause 8.1]
     \label{lause:pujoskaaviopläjäys}
     Olkoot $\Gamma(\underline{m})$ ja $\Gamma_i(\underline{m_i})$, $i\in\N_0$ pujoskaavioita.
