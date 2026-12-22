@@ -1,0 +1,67 @@
+\begin{thebibliography}{10}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Brieskorn ja Knörrer(1986)]{BK1986}
+Egbert Brieskorn ja Horst Knörrer.
+\newblock \emph{Plane Algebraic Curves}.
+\newblock Springer, 1986.
+\newblock \doi{https://doi.org/10.1007/978-3-0348-5097-1}.
+
+\bibitem[Eisenbud ja Neumann(1985)]{EN1985}
+David Eisenbud ja Walter~D. Neumann.
+\newblock \emph{Three-Dimensional Link Theory and Invariants of Plane Curve Singularities}, volume 110 of \emph{Annals of Mathematics Studies}.
+\newblock Princeton University Press, Princeton, NJ, 1985.
+\newblock URL \url{http://www.jstor.org/stable/j.ctt1bgzb9w}.
+
+\bibitem[Gathmann(2026)]{gathmann-ag}
+Andreas Gathmann.
+\newblock Algebraic geometry.
+\newblock Lecture notes, 2026.
+\newblock URL \url{https://agag-gathmann.math.rptu.de/en/alggeom.php}.
+
+\bibitem[Hatcher(2002)]{Hatcher2002}
+Allen Hatcher.
+\newblock \emph{Algebraic Topology}.
+\newblock Cambridge University Press, 2002.
+\newblock URL \url{https://pi.math.cornell.edu/~hatcher/AT/ATpage.html}.
+
+\bibitem[Koski(2024)]{koski2024topology}
+Aleksis Koski.
+\newblock General topology, Maaliskuu 2024.
+\newblock URL \url{https://atkoski.fi/topology.pdf}.
+\newblock Lecture notes.
+
+\bibitem[Lee(2012)]{Lee2012}
+John~M. Lee.
+\newblock \emph{Introduction to Smooth Manifolds}.
+\newblock Springer, New York, NY, 2nd edition, 2012.
+\newblock \doi{10.1007/978-1-4419-9982-1}.
+
+\bibitem[Munkres(2000)]{Munkres2000}
+James~R. Munkres.
+\newblock \emph{Topology}.
+\newblock Prentice Hall, Upper Saddle River, NJ, 2nd edition, 2000.
+\newblock ISBN 978-0-13-181629-9.
+
+\bibitem[Neumann(1989)]{Neumann1989}
+Walter~D. Neumann.
+\newblock Complex algebraic plane curves via their links at infinity.
+\newblock \emph{Inventiones mathematicae}, 98\penalty0 (3):\penalty0 445--490, 1989.
+\newblock URL \url{http://eudml.org/doc/143738}.
+
+\bibitem[Rolfsen(1976)]{Rolfsen1976}
+Dale Rolfsen.
+\newblock \emph{Knots and Links}.
+\newblock AMS Chelsea Publishing, 1976.
+
+\bibitem[Saveliev(2002)]{Saveliev2002}
+Nikolai Saveliev.
+\newblock \emph{Invariants of Homology 3-Spheres}.
+\newblock Springer, 2002.
+\newblock \doi{https://doi.org/10.1007/978-3-662-04705-7}.
+
+\end{thebibliography}

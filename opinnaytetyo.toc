@@ -1,0 +1,35 @@
+\babel@toc {finnish}{}\relax 
+\contentsline {section}{Tiivistelm\"a{} }{3}{section*.1}%
+\contentsline {section}{Tiivistelm\"a{} (englanniksi)}{4}{section*.2}%
+\contentsline {section}{Sis\"allys}{5}{section*.3}%
+\contentsline {section}{\numberline {1}Johdanto}{6}{section.1}%
+\contentsline {section}{\numberline {2}Differentiaaligeometriaa}{7}{section.2}%
+\contentsline {subsection}{\numberline {2.1}Sileät monistot}{7}{subsection.2.1}%
+\contentsline {subsection}{\numberline {2.2}Tangenttiavaruus}{9}{subsection.2.2}%
+\contentsline {subsection}{\numberline {2.3}Suunnistus vektoriavaruudessa ja monistossa}{10}{subsection.2.3}%
+\contentsline {section}{\numberline {3}Algebralliset käyrät ja projektiiviset avaruudet}{12}{section.3}%
+\contentsline {subsection}{\numberline {3.1}Affiinit algebralliset käyrät kompleksitasossa}{12}{subsection.3.1}%
+\contentsline {subsection}{\numberline {3.2}Singulariteetit ja säännöllisyys}{15}{subsection.3.2}%
+\contentsline {subsection}{\numberline {3.3}Projektiivinen avaruus}{15}{subsection.3.3}%
+\contentsline {subsection}{\numberline {3.4}Projektiiviset käyrät}{17}{subsection.3.4}%
+\contentsline {section}{\numberline {4}Algebrotopologiset määritelmät}{19}{section.4}%
+\contentsline {subsection}{\numberline {4.1}Kimput}{20}{subsection.4.1}%
+\contentsline {subsection}{\numberline {4.2}Kuidut}{21}{subsection.4.2}%
+\contentsline {subsection}{\numberline {4.3}Putket}{21}{subsection.4.3}%
+\contentsline {subsection}{\numberline {4.4}Homologiaa pintapuolisesti}{22}{subsection.4.4}%
+\contentsline {subsection}{\numberline {4.5}Kuidutetut avaruudet}{25}{subsection.4.5}%
+\contentsline {section}{\numberline {5}Solmut ja linkit}{31}{section.5}%
+\contentsline {subsection}{\numberline {5.1}Perusmääritelmät}{31}{subsection.5.1}%
+\contentsline {subsection}{\numberline {5.2}Torussolmut}{33}{subsection.5.2}%
+\contentsline {subsection}{\numberline {5.3}Pujonta}{35}{subsection.5.3}%
+\contentsline {section}{\numberline {6}Pujoskaavio}{35}{section.6}%
+\contentsline {subsection}{\numberline {6.1}Pujoskaavion synty}{36}{subsection.6.1}%
+\contentsline {subsection}{\numberline {6.2}Pujoskaavioiden ominaisuuksia}{40}{subsection.6.2}%
+\contentsline {section}{\numberline {7}Algebrallisten käyrien yhteys solmuteoriaan}{43}{section.7}%
+\contentsline {subsection}{\numberline {7.1}Käyrän Puiseux-sarja}{43}{subsection.7.1}%
+\contentsline {subsection}{\numberline {7.2}Solmujen ja polynomien yhteys}{49}{subsection.7.2}%
+\contentsline {section}{\numberline {8}RPI-kaaviot äärettömyydessä}{53}{section.8}%
+\contentsline {subsection}{\numberline {8.1}Algebrallisen käyrän pujoskaavio}{53}{subsection.8.1}%
+\contentsline {subsection}{\numberline {8.2}Säännöllisyydestä}{57}{subsection.8.2}%
+\contentsline {subsection}{\numberline {8.3}Esimerkki käyrän luokittelusta}{59}{subsection.8.3}%
+\contentsline {section}{\numberline {9}Yhteenveto}{60}{section.9}%

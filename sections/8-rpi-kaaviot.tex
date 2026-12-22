@@ -76,7 +76,7 @@ Nyt voidaan viimein antaa päätulos. Tuloksen todistus on jaettu kahteen osaan 
         \node[rectangle node, inner sep=2pt] (G) at (0,0) {$\Gamma_i$};
         \draw[->] (G) -- ++(180:0.7cm);
     \end{tikzpicture} 
-    on (iteroitu) toruslinkki ja lisäksi $K_0$ on epäsolmu (isotooppinen ympyrään $\S^1$). \textbf{Suora lainaus:} Tämän johdosta korkeintaan yksi lähipaino kussakin silmussa ei ole yksi (tätä en ymmärtänyt?).
+    on (iteroitu) toruslinkki ja lisäksi $K_0$ on epäsolmu (isotooppinen ympyrään $\S^1$). Lähteessä~\citep[kappale II.7]{EN1985} on tarkasteltu tarkemmin Seifert-avaruuksia ja Seifert-linkkejä, mutta tähän riittävä tieto on, että pujomalla saatu avaruus on $\S^3$ jos ja vain jos korkeintaan yksi sen lähipainoista ei ole yksi. Siis tässä tapauksessa korkeintaan yksi lähipaino ei ole yksi.
 
     Olkoon $N(\P^1)$ äärettömyyshorisontin putkiympäristö. Tällöin $S^3=\partial N(\P^1)$ on pallo äärettömyydessä, jolloin $\linkki_\infty=(S^3,S^3\cap C)$ on äärettömyyslinkki. $N(\P^1)$ voidaan konstruoida $\bar D$:stä lisäämällä 2-kahva komponenttiin $K_0\subset S$, joten $\linkki_\infty$ saadaan linkistä $\linkki$ $(+1)$-Dehn-kirurgialla suhteen komponentin $K_0$. Proposition 3.4 \citep{Neumann1989} nojalla $\linkki_\infty$:llä on pujoskaavio
     \begin{center}
@@ -129,7 +129,7 @@ Nyt voidaan viimein antaa päätulos. Tuloksen todistus on jaettu kahteen osaan 
     \begin{equation*}
         \deg V=\deg V\deg P=\#\{p_i\in V\cap P\},
     \end{equation*}
-    missä $P\subset\C^2$ on mikä tahansa suora. On olemassa säde $R>0$, jota suuremmilla etäisyyksillä origosta käyrien $V$ ja $P$ käytös ei olennaisesti muutu, joten leikkauspisteet voidaan laskea tämän kokoisessa kiekossa $D_R^4\subset\C^2$. \textcolor{red}{But the intersection number of two relative 2-cycles in a disk is the linking number of their boundaries in $\partial D_R^4$}. Yleisen suoran $P$ äärettömyyslinkkiä voidaan ajatella äärettömyyshorisontin $\P^1$ virtuaalisena komponenttina $\solmu_\text{juuri}$. Siis $\deg V=\ell_\text{juuri}$, missä 
+    missä $P\subset\C^2$ on mikä tahansa suora. On olemassa säde $R>0$, jota suuremmilla etäisyyksillä origosta käyrien $V$ ja $P$ käytös ei olennaisesti muutu, joten leikkauspisteet voidaan laskea tämän kokoisessa kiekossa $D_R^4\subset\C^2$. Määritelmän~\ref{maar:linkkiluku2} nojalla käyrien leikkauspiste kiekossa on sama kuin niiden reunojen linkkiluku $\S^3$:ssa. Yleisen suoran $P$ äärettömyyslinkkiä voidaan ajatella äärettömyyshorisontin $\P^1$ virtuaalisena komponenttina $\solmu_\text{juuri}$. Siis $\deg V=\ell_\text{juuri}$, missä 
     \begin{equation*}
         \ell_\text{juuri}=\ell(\Omega,\solmu_\text{juuri}).
     \end{equation*}
@@ -163,7 +163,7 @@ Nyt voidaan viimein antaa päätulos. Tuloksen todistus on jaettu kahteen osaan 
         \node[rectangle node, inner sep=2pt] (G) at (0,0) {$\Gamma_1$};
         \draw[->] (G) -- ++(180:0.7cm);
     \end{tikzpicture} 
-    kaukopainotkin ovat positiivisia. Siispä se on singulariteettilinkin pujoskaavio ja se voidaan esittää käyrän $C_1\cup\P^1$ singulariteettina pisteessä $y_1\in\P^1$ (miksi?). Jos $\Omega$ ja $\Gamma$ ovatkin $n$:stä komponentista $\Omega_i,\Gamma_i$ koostuvia, induktiolla voidaan osoittaa kaavion
+    kaukopainotkin ovat positiivisia. Siispä se on singulariteettilinkin pujoskaavio ja se voidaan esittää käyrän $C_1\cup\P^1$ singulariteettina pisteessä $y_1\in\P^1$. Jos $\Omega$ ja $\Gamma$ ovatkin $n$:stä komponentista $\Omega_i,\Gamma_i$ koostuvia, induktiolla voidaan osoittaa kaavion
     \begin{tikzpicture}[baseline=(G.base)]
         \node[rectangle node, inner sep=2pt] (G) at (0,0) {$\Gamma_i$};
         \draw[->] (G) -- ++(180:0.7cm);
@@ -222,7 +222,9 @@ Polynomilla $f$ on vain äärellinen määrä äärettömyydessä epäsäännöl
     \end{equation*}
     jossa termiltä $l_v$ on poistettu itseisarvomerkit. Neumann osoittaa, että $\chi(F_0)=\chi_0$, mikä implikoi $|l_v|=l_v$ eli $l_v>0$.
 
-    Käsitellään seuraavaksi kohta (ii). Ideana on tässä valita riittävän suuri $N\in\N$ ja tehdä polynomille $f(x,y)$ koordinaatinvaihdos $(x,y)\mapsto(x,y+x^N)$. Koordinaatinvaihdos on automorfismi, joten se ei oleellisesti muuta polynomin ominaisuuksia ja käyrän alkuperäinen topologinen ekvivalenssiluokka voidaan yhä jäljittää. Koska $N$ on suuri, on homogenisoidulla polynomilla $F(X,Y,Z)$ koordinaatinvaihdoksen jälkeen vain yksi äärettömyyspiste $[0:1:0]$... en ihan tajua mitä Neumann tekee sivulla 465?? Mihin hänen todistuksensa perustuu ja miksi se toimii?
+    Käsitellään seuraavaksi kohta (ii). Tässä kohtaa on jo osoitettu, että tasokäyrän $V=V(f)$ äärettömyyslinkki sisältää osalinkkinä alkuperäisen käyrän äärettömyyslinkin. Neumannin ideana on muokata polynomia $f\leadsto f_\text{uusi}$ siten, että $f_\text{uusi}$ on kiitettävä, mutta sen linkki on topologisesti sama kuin $f$:n. Ensiksi  muuttujanvaihdoksella $(x,y)\mapsto(x,y+x^N)$, kun $N>0$ on suuri. Muuttujanvaihdos on automorfismi, joten se ei oleellisesti muuta polynomin ominaisuuksia ja käyrän alkuperäinen topologinen ekvivalenssiluokka voidaan yhä jäljittää. Koska $N$ on suuri, on homogenisoidulla polynomilla $F(X,Y,Z)$ koordinaatinvaihdoksen jälkeen vain yksi äärettömyyspiste $[0:1:0]$.
+
+    Tämän jälkeen paikallisissa affiinisissa $(x,z)$-koordinaateissa käyrän yhtälö on $F(x,1,z)=0$ ja Neumann muuttaa käyrää lisäämällä siihen termejä $a_ix^{p_i}y^{q_i}$, missä termin aste $p_iq_i$ on hyvin suuri; merkitään tätä $\hat F$. Tasokäyrien äärellisen määräytyvyyden nojalla tasokäyrän Puiseux- tai Taylor-laajennuksessa sen paikalliseen singulariteettiin eivät vaikuta korkea-asteiset termit (tätä sivuttiin osiossa 7, mutta esimerkiksi lähteessä \citep[kappaleet 8.3-8.4]{BK1986} asiaa tarkastellaan seikkaperäisemmin), joten termejä lisättäessä linkki ei muutu. Olkoon $m$ korkein $\hat F$:ssa esiintyvä termi. Nyt $F_\text{uusi}$ saadaan homogenisoimalla $\hat F$ ja $f_\text{uusi}(x,y)=F_\text{uusi}(x,y,1)$. Lopuksi osoitetaan, että mikä tahansa muu kuitu $f_\text{uusi}(x,y)=-c$ homogenisoituu muotoon $F_\text{uusi}(x,y,z)+cz^m=0$ ja termi $cz^m$ ei muuta singulariteettia lainkaan tapauksissa $z=0$ ja $z\ne0$ (äärellinen määräytyvyys), joten $f_\text{uusi}$ on kiitettävä.
 \end{proof}
 
 \subsection{Esimerkki käyrän luokittelusta}
@@ -302,6 +304,4 @@ jolla olisi ollut moninkerta $d$. Polynomin äärettömyyslinkille voitaisiin pi
                         node[edge value, near end] {} (q2);
     \end{tikzpicture}
 \end{center}
-jossa $(d)$ ilmaisee komponentin moninkertaa $d$. 
-
-Haluaisin soveltaa päätulosta toiseen suuntaan ja saada iteroidun torussolmun. Satutko tietämään millä polynomilla kaavio on iteroitu torussolmu? Kokeilin paria ja kävi huono tuuri.
+jossa $(d)$ ilmaisee komponentin moninkertaa $d$.
